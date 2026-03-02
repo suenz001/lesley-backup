@@ -1,0 +1,2000 @@
+2026-02-27 18:37:19,468 [INFO] 📖 Book: rate=0.00010000 period=2 amount=1661 | lender=24 borrower=25
+2026-02-27 18:37:19,468 [INFO] 📖 Book: rate=0.00010000 period=2 amount=1661 | lender=24 borrower=25
+2026-02-27 18:37:20,173 [INFO] 📩 Received: [44213, [0.0001, 2, 12, 1812]]...
+2026-02-27 18:37:20,173 [INFO] 📩 Received: [44213, [0.0001, 2, 12, 1812]]...
+2026-02-27 18:37:20,173 [INFO] 📖 Book: rate=0.00010000 period=2 amount=1812 | lender=24 borrower=25
+2026-02-27 18:37:20,173 [INFO] 📖 Book: rate=0.00010000 period=2 amount=1812 | lender=24 borrower=25
+2026-02-27 18:37:20,664 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:37:20,664 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:37:20,666 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:37:20,666 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:37:20,666 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:37:20,666 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:37:20,666 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:37:20,666 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:37:20,666 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:37:20,666 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:37:20,666 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:37:20,666 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:37:20,666 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:37:20,666 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:37:20,778 [INFO] 📩 Received: [44213, [0.0001, 2, 13, 1963]]...
+2026-02-27 18:37:20,778 [INFO] 📩 Received: [44213, [0.0001, 2, 13, 1963]]...
+2026-02-27 18:37:20,778 [INFO] 📖 Book: rate=0.00010000 period=2 amount=1963 | lender=24 borrower=25
+2026-02-27 18:37:20,778 [INFO] 📖 Book: rate=0.00010000 period=2 amount=1963 | lender=24 borrower=25
+2026-02-27 18:37:21,587 [INFO] 📩 Received: [44213, [0.0001, 2, 14, 2114]]...
+2026-02-27 18:37:21,587 [INFO] 📩 Received: [44213, [0.0001, 2, 14, 2114]]...
+2026-02-27 18:37:21,588 [INFO] 📖 Book: rate=0.00010000 period=2 amount=2114 | lender=24 borrower=25
+2026-02-27 18:37:21,588 [INFO] 📖 Book: rate=0.00010000 period=2 amount=2114 | lender=24 borrower=25
+2026-02-27 18:37:21,898 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:37:21,898 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:37:22,120 [INFO] 📩 Received: [44213, [0.0001, 2, 15, 2265]]...
+2026-02-27 18:37:22,120 [INFO] 📩 Received: [44213, [0.0001, 2, 15, 2265]]...
+2026-02-27 18:37:22,120 [INFO] 📖 Book: rate=0.00010000 period=2 amount=2265 | lender=24 borrower=25
+2026-02-27 18:37:22,120 [INFO] 📖 Book: rate=0.00010000 period=2 amount=2265 | lender=24 borrower=25
+2026-02-27 18:37:23,005 [INFO] 📩 Received: [44213, [0.0001, 2, 16, 2416]]...
+2026-02-27 18:37:23,005 [INFO] 📩 Received: [44213, [0.0001, 2, 16, 2416]]...
+2026-02-27 18:37:23,005 [INFO] 📖 Book: rate=0.00010000 period=2 amount=2416 | lender=24 borrower=25
+2026-02-27 18:37:23,005 [INFO] 📖 Book: rate=0.00010000 period=2 amount=2416 | lender=24 borrower=25
+2026-02-27 18:37:23,200 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:37:23,200 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:37:23,201 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:37:23,201 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:37:23,201 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:37:23,201 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:37:23,201 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:37:23,201 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:37:23,201 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:37:23,201 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:37:23,201 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:37:23,201 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:37:23,202 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:37:23,202 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:37:23,305 [INFO] 📩 Received: [44213, [0.00012890000000000002, 2, 17, 9166.38661919]]...
+2026-02-27 18:37:23,305 [INFO] 📩 Received: [44213, [0.00012890000000000002, 2, 17, 9166.38661919]]...
+2026-02-27 18:37:23,305 [INFO] 📖 Book: rate=0.00012890 period=2 amount=9166.38661919 | lender=24 borrower=25
+2026-02-27 18:37:23,305 [INFO] 📖 Book: rate=0.00012890 period=2 amount=9166.38661919 | lender=24 borrower=25
+2026-02-27 18:37:23,660 [INFO] 📩 Received: [44213, [0.0001, 2, 17, 2567]]...
+2026-02-27 18:37:23,660 [INFO] 📩 Received: [44213, [0.0001, 2, 17, 2567]]...
+2026-02-27 18:37:23,660 [INFO] 📖 Book: rate=0.00010000 period=2 amount=2567 | lender=24 borrower=25
+2026-02-27 18:37:23,660 [INFO] 📖 Book: rate=0.00010000 period=2 amount=2567 | lender=24 borrower=25
+2026-02-27 18:37:23,660 [INFO] 📩 Received: [44213, [0.000103003, 2, 10, 6158.65150298]]...
+2026-02-27 18:37:23,660 [INFO] 📩 Received: [44213, [0.000103003, 2, 10, 6158.65150298]]...
+2026-02-27 18:37:23,660 [INFO] 📖 Book: rate=0.00010300 period=2 amount=6158.65150298 | lender=24 borrower=25
+2026-02-27 18:37:23,660 [INFO] 📖 Book: rate=0.00010300 period=2 amount=6158.65150298 | lender=24 borrower=25
+2026-02-27 18:37:23,660 [INFO] 📩 Received: [44213, [0.00012890000000000002, 2, 18, 9666.38661919]]...
+2026-02-27 18:37:23,660 [INFO] 📩 Received: [44213, [0.00012890000000000002, 2, 18, 9666.38661919]]...
+2026-02-27 18:37:23,660 [INFO] 📖 Book: rate=0.00012890 period=2 amount=9666.38661919 | lender=24 borrower=25
+2026-02-27 18:37:23,660 [INFO] 📖 Book: rate=0.00012890 period=2 amount=9666.38661919 | lender=24 borrower=25
+2026-02-27 18:37:24,063 [INFO] 📩 Received: [44213, [0.00019082, 2, 0, 1]]...
+2026-02-27 18:37:24,063 [INFO] 📩 Received: [44213, [0.00019082, 2, 0, 1]]...
+2026-02-27 18:37:24,063 [INFO] 📖 Book: rate=0.00019082 period=2 amount=1 | lender=24 borrower=24
+2026-02-27 18:37:24,063 [INFO] 📖 Book: rate=0.00019082 period=2 amount=1 | lender=24 borrower=24
+2026-02-27 18:37:24,063 [INFO] 📩 Received: [44213, [0.00025416, 2, 1, 3335.21318914]]...
+2026-02-27 18:37:24,063 [INFO] 📩 Received: [44213, [0.00025416, 2, 1, 3335.21318914]]...
+2026-02-27 18:37:24,063 [INFO] 📖 Book: rate=0.00025416 period=2 amount=3335.21318914 | lender=24 borrower=25
+2026-02-27 18:37:24,063 [INFO] 📖 Book: rate=0.00025416 period=2 amount=3335.21318914 | lender=24 borrower=25
+2026-02-27 18:37:24,280 [INFO] 📩 Received: [44213, [0.0001, 2, 18, 2718]]...
+2026-02-27 18:37:24,280 [INFO] 📩 Received: [44213, [0.0001, 2, 18, 2718]]...
+2026-02-27 18:37:24,281 [INFO] 📖 Book: rate=0.00010000 period=2 amount=2718 | lender=24 borrower=25
+2026-02-27 18:37:24,281 [INFO] 📖 Book: rate=0.00010000 period=2 amount=2718 | lender=24 borrower=25
+2026-02-27 18:37:24,281 [INFO] 📩 Received: [44213, [0.00012890000000000002, 2, 19, 10166.38661919]]...
+2026-02-27 18:37:24,281 [INFO] 📩 Received: [44213, [0.00012890000000000002, 2, 19, 10166.38661919]]...
+2026-02-27 18:37:24,281 [INFO] 📖 Book: rate=0.00012890 period=2 amount=10166.38661919 | lender=24 borrower=25
+2026-02-27 18:37:24,281 [INFO] 📖 Book: rate=0.00012890 period=2 amount=10166.38661919 | lender=24 borrower=25
+2026-02-27 18:37:24,540 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:37:24,540 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:37:24,704 [INFO] 📩 Received: [44213, [0.00012890000000000002, 2, 20, 10666.38661919]]...
+2026-02-27 18:37:24,704 [INFO] 📩 Received: [44213, [0.00012890000000000002, 2, 20, 10666.38661919]]...
+2026-02-27 18:37:24,704 [INFO] 📖 Book: rate=0.00012890 period=2 amount=10666.38661919 | lender=24 borrower=25
+2026-02-27 18:37:24,704 [INFO] 📖 Book: rate=0.00012890 period=2 amount=10666.38661919 | lender=24 borrower=25
+2026-02-27 18:37:24,907 [INFO] 📩 Received: [44213, [0.0001, 2, 19, 2869]]...
+2026-02-27 18:37:24,907 [INFO] 📩 Received: [44213, [0.0001, 2, 19, 2869]]...
+2026-02-27 18:37:24,907 [INFO] 📖 Book: rate=0.00010000 period=2 amount=2869 | lender=24 borrower=25
+2026-02-27 18:37:24,907 [INFO] 📖 Book: rate=0.00010000 period=2 amount=2869 | lender=24 borrower=25
+2026-02-27 18:37:25,264 [INFO] 📩 Received: [44213, [0.000103003, 2, 11, 6658.65150298]]...
+2026-02-27 18:37:25,264 [INFO] 📩 Received: [44213, [0.000103003, 2, 11, 6658.65150298]]...
+2026-02-27 18:37:25,264 [INFO] 📖 Book: rate=0.00010300 period=2 amount=6658.65150298 | lender=24 borrower=25
+2026-02-27 18:37:25,264 [INFO] 📖 Book: rate=0.00010300 period=2 amount=6658.65150298 | lender=24 borrower=25
+2026-02-27 18:37:25,264 [INFO] 📩 Received: [44213, [0.00013698630136986303, 2, 1, 500]]...
+2026-02-27 18:37:25,264 [INFO] 📩 Received: [44213, [0.00013698630136986303, 2, 1, 500]]...
+2026-02-27 18:37:25,264 [INFO] 📖 Book: rate=0.00013699 period=2 amount=500 | lender=24 borrower=25
+2026-02-27 18:37:25,264 [INFO] 📖 Book: rate=0.00013699 period=2 amount=500 | lender=24 borrower=25
+2026-02-27 18:37:25,463 [INFO] 📩 Received: [44213, [8.672602739726028e-05, 2, 3, 1500]]...
+2026-02-27 18:37:25,463 [INFO] 📩 Received: [44213, [8.672602739726028e-05, 2, 3, 1500]]...
+2026-02-27 18:37:25,463 [INFO] 📖 Book: rate=0.00008673 period=2 amount=1500 | lender=24 borrower=25
+2026-02-27 18:37:25,463 [INFO] 📖 Book: rate=0.00008673 period=2 amount=1500 | lender=24 borrower=25
+2026-02-27 18:37:25,700 [INFO] 📩 Received: [44213, [0.000103003, 2, 12, 7158.65150298]]...
+2026-02-27 18:37:25,700 [INFO] 📩 Received: [44213, [0.000103003, 2, 12, 7158.65150298]]...
+2026-02-27 18:37:25,700 [INFO] 📖 Book: rate=0.00010300 period=2 amount=7158.65150298 | lender=24 borrower=25
+2026-02-27 18:37:25,700 [INFO] 📖 Book: rate=0.00010300 period=2 amount=7158.65150298 | lender=24 borrower=25
+2026-02-27 18:37:25,734 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:37:25,734 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:37:25,735 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:37:25,735 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:37:25,736 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:37:25,736 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:37:25,736 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:37:25,736 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:37:25,736 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:37:25,736 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:37:25,736 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:37:25,736 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:37:25,736 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:37:25,736 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:37:25,903 [INFO] 📩 Received: [44213, [0.00013698630136986303, 2, 0, 1]]...
+2026-02-27 18:37:25,903 [INFO] 📩 Received: [44213, [0.00013698630136986303, 2, 0, 1]]...
+2026-02-27 18:37:25,903 [INFO] 📖 Book: rate=0.00013699 period=2 amount=1 | lender=24 borrower=24
+2026-02-27 18:37:25,903 [INFO] 📖 Book: rate=0.00013699 period=2 amount=1 | lender=24 borrower=24
+2026-02-27 18:37:25,903 [INFO] 📩 Received: [44213, [0.0002589041095890411, 2, 1, 150]]...
+2026-02-27 18:37:25,903 [INFO] 📩 Received: [44213, [0.0002589041095890411, 2, 1, 150]]...
+2026-02-27 18:37:25,903 [INFO] 📖 Book: rate=0.00025890 period=2 amount=150 | lender=24 borrower=25
+2026-02-27 18:37:25,903 [INFO] 📖 Book: rate=0.00025890 period=2 amount=150 | lender=24 borrower=25
+2026-02-27 18:37:26,064 [INFO] 📩 Received: [44213, [0.0001, 2, 20, 3020]]...
+2026-02-27 18:37:26,064 [INFO] 📩 Received: [44213, [0.0001, 2, 20, 3020]]...
+2026-02-27 18:37:26,064 [INFO] 📖 Book: rate=0.00010000 period=2 amount=3020 | lender=24 borrower=25
+2026-02-27 18:37:26,064 [INFO] 📖 Book: rate=0.00010000 period=2 amount=3020 | lender=24 borrower=25
+2026-02-27 18:37:26,263 [INFO] 📩 Received: [44213, [0.000103003, 2, 13, 7659.31199011]]...
+2026-02-27 18:37:26,263 [INFO] 📩 Received: [44213, [0.000103003, 2, 13, 7659.31199011]]...
+2026-02-27 18:37:26,264 [INFO] 📖 Book: rate=0.00010300 period=2 amount=7659.31199011 | lender=24 borrower=25
+2026-02-27 18:37:26,264 [INFO] 📖 Book: rate=0.00010300 period=2 amount=7659.31199011 | lender=24 borrower=25
+2026-02-27 18:37:26,977 [INFO] 📩 Received: [44213, [8.672602739726028e-05, 2, 4, 2000]]...
+2026-02-27 18:37:26,977 [INFO] 📩 Received: [44213, [8.672602739726028e-05, 2, 4, 2000]]...
+2026-02-27 18:37:26,977 [INFO] 📖 Book: rate=0.00008673 period=2 amount=2000 | lender=24 borrower=25
+2026-02-27 18:37:26,977 [INFO] 📖 Book: rate=0.00008673 period=2 amount=2000 | lender=24 borrower=25
+2026-02-27 18:37:27,061 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:37:27,061 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:37:27,183 [INFO] 📩 Received: [44213, [0.0002589041095890411, 2, 0, 1]]...
+2026-02-27 18:37:27,183 [INFO] 📩 Received: [44213, [0.0002589041095890411, 2, 0, 1]]...
+2026-02-27 18:37:27,183 [INFO] 📖 Book: rate=0.00025890 period=2 amount=1 | lender=24 borrower=24
+2026-02-27 18:37:27,183 [INFO] 📖 Book: rate=0.00025890 period=2 amount=1 | lender=24 borrower=24
+2026-02-27 18:37:27,183 [INFO] 📩 Received: [44213, [0.00013698630136986303, 2, 2, 1000]]...
+2026-02-27 18:37:27,183 [INFO] 📩 Received: [44213, [0.00013698630136986303, 2, 2, 1000]]...
+2026-02-27 18:37:27,183 [INFO] 📖 Book: rate=0.00013699 period=2 amount=1000 | lender=24 borrower=25
+2026-02-27 18:37:27,183 [INFO] 📖 Book: rate=0.00013699 period=2 amount=1000 | lender=24 borrower=25
+2026-02-27 18:37:28,374 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:37:28,374 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:37:28,375 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:37:28,375 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:37:28,375 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:37:28,375 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:37:28,375 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:37:28,375 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:37:28,375 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:37:28,375 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:37:28,376 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:37:28,376 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:37:28,376 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:37:28,376 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:37:28,474 [INFO] 📩 Received: [44213, [0.00025416, 2, 0, 1]]...
+2026-02-27 18:37:28,474 [INFO] 📩 Received: [44213, [0.00025416, 2, 0, 1]]...
+2026-02-27 18:37:28,474 [INFO] 📖 Book: rate=0.00025416 period=2 amount=1 | lender=24 borrower=24
+2026-02-27 18:37:28,474 [INFO] 📖 Book: rate=0.00025416 period=2 amount=1 | lender=24 borrower=24
+2026-02-27 18:37:28,474 [INFO] 📩 Received: [44213, [8.052424657534248e-05, 2, 1, 342.47834263]]...
+2026-02-27 18:37:28,474 [INFO] 📩 Received: [44213, [8.052424657534248e-05, 2, 1, 342.47834263]]...
+2026-02-27 18:37:28,474 [INFO] 📖 Book: rate=0.00008052 period=2 amount=342.47834263 | lender=24 borrower=25
+2026-02-27 18:37:28,474 [INFO] 📖 Book: rate=0.00008052 period=2 amount=342.47834263 | lender=24 borrower=25
+2026-02-27 18:37:28,803 [INFO] 📩 Received: [44213, [8.052424657534248e-05, 2, 0, 1]]...
+2026-02-27 18:37:28,803 [INFO] 📩 Received: [44213, [8.052424657534248e-05, 2, 0, 1]]...
+2026-02-27 18:37:28,803 [INFO] 📖 Book: rate=0.00008052 period=2 amount=1 | lender=24 borrower=24
+2026-02-27 18:37:28,803 [INFO] 📖 Book: rate=0.00008052 period=2 amount=1 | lender=24 borrower=24
+2026-02-27 18:37:28,803 [INFO] 📩 Received: [44213, [0.00025416, 2, 1, 3335.21318914]]...
+2026-02-27 18:37:28,803 [INFO] 📩 Received: [44213, [0.00025416, 2, 1, 3335.21318914]]...
+2026-02-27 18:37:28,803 [INFO] 📖 Book: rate=0.00025416 period=2 amount=3335.21318914 | lender=24 borrower=25
+2026-02-27 18:37:28,803 [INFO] 📖 Book: rate=0.00025416 period=2 amount=3335.21318914 | lender=24 borrower=25
+2026-02-27 18:37:29,701 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:37:29,701 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:37:30,995 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:37:30,995 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:37:30,997 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:37:30,997 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:37:30,997 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:37:30,997 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:37:30,997 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:37:30,997 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:37:30,997 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:37:30,997 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:37:30,997 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:37:30,997 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:37:30,997 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:37:30,997 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:37:32,252 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:37:32,252 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:37:33,546 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:37:33,546 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:37:33,547 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:37:33,547 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:37:33,548 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:37:33,548 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:37:33,548 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:37:33,548 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:37:33,548 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:37:33,548 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:37:33,548 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:37:33,548 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:37:33,548 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:37:33,548 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:37:33,565 [INFO] 📩 Received: [0, 'hb']...
+2026-02-27 18:37:33,565 [INFO] 📩 Received: [0, 'hb']...
+2026-02-27 18:37:33,565 [INFO] 📩 Received: [44213, 'hb']...
+2026-02-27 18:37:33,565 [INFO] 📩 Received: [44213, 'hb']...
+2026-02-27 18:37:34,477 [INFO] 📩 Received: [44213, [0.00012890000000000002, 2, 21, 11166.38661919]]...
+2026-02-27 18:37:34,477 [INFO] 📩 Received: [44213, [0.00012890000000000002, 2, 21, 11166.38661919]]...
+2026-02-27 18:37:34,477 [INFO] 📖 Book: rate=0.00012890 period=2 amount=11166.38661919 | lender=24 borrower=25
+2026-02-27 18:37:34,477 [INFO] 📖 Book: rate=0.00012890 period=2 amount=11166.38661919 | lender=24 borrower=25
+2026-02-27 18:37:34,824 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:37:34,824 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:37:35,506 [INFO] 📩 Received: [44213, [0.00012890000000000002, 2, 22, 11666.38661919]]...
+2026-02-27 18:37:35,506 [INFO] 📩 Received: [44213, [0.00012890000000000002, 2, 22, 11666.38661919]]...
+2026-02-27 18:37:35,506 [INFO] 📖 Book: rate=0.00012890 period=2 amount=11666.38661919 | lender=24 borrower=25
+2026-02-27 18:37:35,506 [INFO] 📖 Book: rate=0.00012890 period=2 amount=11666.38661919 | lender=24 borrower=25
+2026-02-27 18:37:36,082 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:37:36,082 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:37:36,084 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:37:36,084 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:37:36,084 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:37:36,084 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:37:36,084 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:37:36,084 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:37:36,084 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:37:36,084 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:37:36,084 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:37:36,084 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:37:36,084 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:37:36,084 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:37:36,094 [INFO] 📩 Received: [44213, [0.00012890000000000002, 2, 23, 12166.38661919]]...
+2026-02-27 18:37:36,094 [INFO] 📩 Received: [44213, [0.00012890000000000002, 2, 23, 12166.38661919]]...
+2026-02-27 18:37:36,094 [INFO] 📖 Book: rate=0.00012890 period=2 amount=12166.38661919 | lender=24 borrower=25
+2026-02-27 18:37:36,094 [INFO] 📖 Book: rate=0.00012890 period=2 amount=12166.38661919 | lender=24 borrower=25
+2026-02-27 18:37:36,490 [INFO] 📩 Received: [44213, [0.00012890000000000002, 2, 24, 12666.38661919]]...
+2026-02-27 18:37:36,490 [INFO] 📩 Received: [44213, [0.00012890000000000002, 2, 24, 12666.38661919]]...
+2026-02-27 18:37:36,490 [INFO] 📖 Book: rate=0.00012890 period=2 amount=12666.38661919 | lender=24 borrower=25
+2026-02-27 18:37:36,490 [INFO] 📖 Book: rate=0.00012890 period=2 amount=12666.38661919 | lender=24 borrower=25
+2026-02-27 18:37:36,998 [INFO] 📩 Received: [44213, [0.00012890000000000002, 2, 25, 13166.38661919]]...
+2026-02-27 18:37:36,998 [INFO] 📩 Received: [44213, [0.00012890000000000002, 2, 25, 13166.38661919]]...
+2026-02-27 18:37:36,998 [INFO] 📖 Book: rate=0.00012890 period=2 amount=13166.38661919 | lender=24 borrower=25
+2026-02-27 18:37:36,998 [INFO] 📖 Book: rate=0.00012890 period=2 amount=13166.38661919 | lender=24 borrower=25
+2026-02-27 18:37:37,312 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:37:37,312 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:37:37,580 [INFO] 📩 Received: [44213, [0.00012890000000000002, 2, 26, 13666.38661919]]...
+2026-02-27 18:37:37,580 [INFO] 📩 Received: [44213, [0.00012890000000000002, 2, 26, 13666.38661919]]...
+2026-02-27 18:37:37,580 [INFO] 📖 Book: rate=0.00012890 period=2 amount=13666.38661919 | lender=24 borrower=25
+2026-02-27 18:37:37,580 [INFO] 📖 Book: rate=0.00012890 period=2 amount=13666.38661919 | lender=24 borrower=25
+2026-02-27 18:37:38,001 [INFO] 📩 Received: [44213, [0.00012890000000000002, 2, 27, 14166.38661919]]...
+2026-02-27 18:37:38,001 [INFO] 📩 Received: [44213, [0.00012890000000000002, 2, 27, 14166.38661919]]...
+2026-02-27 18:37:38,001 [INFO] 📖 Book: rate=0.00012890 period=2 amount=14166.38661919 | lender=24 borrower=25
+2026-02-27 18:37:38,001 [INFO] 📖 Book: rate=0.00012890 period=2 amount=14166.38661919 | lender=24 borrower=25
+2026-02-27 18:37:38,720 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:37:38,720 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:37:38,722 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:37:38,722 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:37:38,722 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:37:38,722 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:37:38,722 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:37:38,722 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:37:38,722 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:37:38,722 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:37:38,722 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:37:38,722 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:37:38,722 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:37:38,722 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:37:39,227 [INFO] 📩 Received: [44213, [0.00012890000000000002, 2, 28, 14666.38661919]]...
+2026-02-27 18:37:39,227 [INFO] 📩 Received: [44213, [0.00012890000000000002, 2, 28, 14666.38661919]]...
+2026-02-27 18:37:39,227 [INFO] 📖 Book: rate=0.00012890 period=2 amount=14666.38661919 | lender=24 borrower=25
+2026-02-27 18:37:39,227 [INFO] 📖 Book: rate=0.00012890 period=2 amount=14666.38661919 | lender=24 borrower=25
+2026-02-27 18:37:39,646 [INFO] 📩 Received: [44213, [0.00012890000000000002, 2, 29, 15166.38661919]]...
+2026-02-27 18:37:39,646 [INFO] 📩 Received: [44213, [0.00012890000000000002, 2, 29, 15166.38661919]]...
+2026-02-27 18:37:39,646 [INFO] 📖 Book: rate=0.00012890 period=2 amount=15166.38661919 | lender=24 borrower=25
+2026-02-27 18:37:39,646 [INFO] 📖 Book: rate=0.00012890 period=2 amount=15166.38661919 | lender=24 borrower=25
+2026-02-27 18:37:39,949 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:37:39,949 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:37:40,150 [INFO] 📩 Received: [44213, [0.00012890000000000002, 2, 30, 15666.38661919]]...
+2026-02-27 18:37:40,150 [INFO] 📩 Received: [44213, [0.00012890000000000002, 2, 30, 15666.38661919]]...
+2026-02-27 18:37:40,150 [INFO] 📖 Book: rate=0.00012890 period=2 amount=15666.38661919 | lender=24 borrower=25
+2026-02-27 18:37:40,150 [INFO] 📖 Book: rate=0.00012890 period=2 amount=15666.38661919 | lender=24 borrower=25
+2026-02-27 18:37:40,501 [INFO] 📩 Received: [44213, [0.000103003, 2, 14, 8159.31199011]]...
+2026-02-27 18:37:40,501 [INFO] 📩 Received: [44213, [0.000103003, 2, 14, 8159.31199011]]...
+2026-02-27 18:37:40,501 [INFO] 📖 Book: rate=0.00010300 period=2 amount=8159.31199011 | lender=24 borrower=25
+2026-02-27 18:37:40,501 [INFO] 📖 Book: rate=0.00010300 period=2 amount=8159.31199011 | lender=24 borrower=25
+2026-02-27 18:37:41,234 [INFO] 📩 Received: [44213, [0.000103003, 2, 15, 8659.31199011]]...
+2026-02-27 18:37:41,234 [INFO] 📩 Received: [44213, [0.000103003, 2, 15, 8659.31199011]]...
+2026-02-27 18:37:41,235 [INFO] 📖 Book: rate=0.00010300 period=2 amount=8659.31199011 | lender=24 borrower=25
+2026-02-27 18:37:41,235 [INFO] 📖 Book: rate=0.00010300 period=2 amount=8659.31199011 | lender=24 borrower=25
+2026-02-27 18:37:41,375 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:37:41,375 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:37:41,376 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:37:41,376 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:37:41,377 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:37:41,377 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:37:41,377 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:37:41,377 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:37:41,377 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:37:41,377 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:37:41,377 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:37:41,377 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:37:41,377 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:37:41,377 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:37:41,595 [INFO] 📩 Received: [44213, [0.000103003, 2, 16, 9159.31199011]]...
+2026-02-27 18:37:41,595 [INFO] 📩 Received: [44213, [0.000103003, 2, 16, 9159.31199011]]...
+2026-02-27 18:37:41,595 [INFO] 📖 Book: rate=0.00010300 period=2 amount=9159.31199011 | lender=24 borrower=25
+2026-02-27 18:37:41,595 [INFO] 📖 Book: rate=0.00010300 period=2 amount=9159.31199011 | lender=24 borrower=25
+2026-02-27 18:37:42,097 [INFO] 📩 Received: [44213, [0.000103003, 2, 17, 9659.31199011]]...
+2026-02-27 18:37:42,097 [INFO] 📩 Received: [44213, [0.000103003, 2, 17, 9659.31199011]]...
+2026-02-27 18:37:42,097 [INFO] 📖 Book: rate=0.00010300 period=2 amount=9659.31199011 | lender=24 borrower=25
+2026-02-27 18:37:42,097 [INFO] 📖 Book: rate=0.00010300 period=2 amount=9659.31199011 | lender=24 borrower=25
+2026-02-27 18:37:42,532 [INFO] 📩 Received: [44213, [0.000103003, 2, 18, 10159.31199011]]...
+2026-02-27 18:37:42,532 [INFO] 📩 Received: [44213, [0.000103003, 2, 18, 10159.31199011]]...
+2026-02-27 18:37:42,532 [INFO] 📖 Book: rate=0.00010300 period=2 amount=10159.31199011 | lender=24 borrower=25
+2026-02-27 18:37:42,532 [INFO] 📖 Book: rate=0.00010300 period=2 amount=10159.31199011 | lender=24 borrower=25
+2026-02-27 18:37:42,691 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:37:42,691 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:37:43,197 [INFO] 📩 Received: [44213, [0.000103003, 2, 19, 10659.31199011]]...
+2026-02-27 18:37:43,197 [INFO] 📩 Received: [44213, [0.000103003, 2, 19, 10659.31199011]]...
+2026-02-27 18:37:43,197 [INFO] 📖 Book: rate=0.00010300 period=2 amount=10659.31199011 | lender=24 borrower=25
+2026-02-27 18:37:43,197 [INFO] 📖 Book: rate=0.00010300 period=2 amount=10659.31199011 | lender=24 borrower=25
+2026-02-27 18:37:43,597 [INFO] 📩 Received: [44213, [0.000103003, 2, 20, 11159.31199011]]...
+2026-02-27 18:37:43,597 [INFO] 📩 Received: [44213, [0.000103003, 2, 20, 11159.31199011]]...
+2026-02-27 18:37:43,597 [INFO] 📖 Book: rate=0.00010300 period=2 amount=11159.31199011 | lender=24 borrower=25
+2026-02-27 18:37:43,597 [INFO] 📖 Book: rate=0.00010300 period=2 amount=11159.31199011 | lender=24 borrower=25
+2026-02-27 18:37:43,930 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:37:43,930 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:37:43,932 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:37:43,932 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:37:43,932 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:37:43,932 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:37:43,932 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:37:43,932 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:37:43,932 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:37:43,932 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:37:43,932 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:37:43,932 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:37:43,933 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:37:43,933 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:37:44,147 [INFO] 📩 Received: [44213, [0.000103003, 2, 21, 11659.31199011]]...
+2026-02-27 18:37:44,147 [INFO] 📩 Received: [44213, [0.000103003, 2, 21, 11659.31199011]]...
+2026-02-27 18:37:44,147 [INFO] 📖 Book: rate=0.00010300 period=2 amount=11659.31199011 | lender=24 borrower=25
+2026-02-27 18:37:44,147 [INFO] 📖 Book: rate=0.00010300 period=2 amount=11659.31199011 | lender=24 borrower=25
+2026-02-27 18:37:45,094 [INFO] 📩 Received: [44213, [0.000103003, 2, 22, 12634.7778379]]...
+2026-02-27 18:37:45,094 [INFO] 📩 Received: [44213, [0.000103003, 2, 22, 12634.7778379]]...
+2026-02-27 18:37:45,094 [INFO] 📖 Book: rate=0.00010300 period=2 amount=12634.7778379 | lender=24 borrower=25
+2026-02-27 18:37:45,094 [INFO] 📖 Book: rate=0.00010300 period=2 amount=12634.7778379 | lender=24 borrower=25
+2026-02-27 18:37:45,167 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:37:45,167 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:37:46,579 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:37:46,579 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:37:46,581 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:37:46,581 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:37:46,581 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:37:46,581 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:37:46,581 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:37:46,581 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:37:46,581 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:37:46,581 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:37:46,581 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:37:46,581 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:37:46,581 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:37:46,581 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:37:47,813 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:37:47,813 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:37:48,568 [INFO] 📩 Received: [0, 'hb']...
+2026-02-27 18:37:48,568 [INFO] 📩 Received: [0, 'hb']...
+2026-02-27 18:37:48,569 [INFO] 📩 Received: [44213, 'hb']...
+2026-02-27 18:37:48,569 [INFO] 📩 Received: [44213, 'hb']...
+2026-02-27 18:37:49,113 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:37:49,113 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:37:49,114 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:37:49,114 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:37:49,115 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:37:49,115 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:37:49,115 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:37:49,115 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:37:49,115 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:37:49,115 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:37:49,115 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:37:49,115 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:37:49,115 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:37:49,115 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:37:50,432 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:37:50,432 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:37:51,647 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:37:51,647 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:37:51,649 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:37:51,649 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:37:51,649 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:37:51,649 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:37:51,649 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:37:51,649 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:37:51,649 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:37:51,649 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:37:51,649 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:37:51,649 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:37:51,649 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:37:51,649 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:37:52,976 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:37:52,976 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:37:53,558 [INFO] 📩 Received: [44213, [0.00025416, 2, 0, 1]]...
+2026-02-27 18:37:53,558 [INFO] 📩 Received: [44213, [0.00025416, 2, 0, 1]]...
+2026-02-27 18:37:53,558 [INFO] 📖 Book: rate=0.00025416 period=2 amount=1 | lender=24 borrower=24
+2026-02-27 18:37:53,558 [INFO] 📖 Book: rate=0.00025416 period=2 amount=1 | lender=24 borrower=24
+2026-02-27 18:37:53,558 [INFO] 📩 Received: [44213, [8.052424657534248e-05, 2, 1, 354.20655223]]...
+2026-02-27 18:37:53,558 [INFO] 📩 Received: [44213, [8.052424657534248e-05, 2, 1, 354.20655223]]...
+2026-02-27 18:37:53,558 [INFO] 📖 Book: rate=0.00008052 period=2 amount=354.20655223 | lender=24 borrower=25
+2026-02-27 18:37:53,558 [INFO] 📖 Book: rate=0.00008052 period=2 amount=354.20655223 | lender=24 borrower=25
+2026-02-27 18:37:53,725 [INFO] 📩 Received: [44213, [8.052424657534248e-05, 2, 0, 1]]...
+2026-02-27 18:37:53,725 [INFO] 📩 Received: [44213, [8.052424657534248e-05, 2, 0, 1]]...
+2026-02-27 18:37:53,725 [INFO] 📖 Book: rate=0.00008052 period=2 amount=1 | lender=24 borrower=24
+2026-02-27 18:37:53,725 [INFO] 📖 Book: rate=0.00008052 period=2 amount=1 | lender=24 borrower=24
+2026-02-27 18:37:53,725 [INFO] 📩 Received: [44213, [0.00025416, 2, 1, 3335.21318914]]...
+2026-02-27 18:37:53,725 [INFO] 📩 Received: [44213, [0.00025416, 2, 1, 3335.21318914]]...
+2026-02-27 18:37:53,725 [INFO] 📖 Book: rate=0.00025416 period=2 amount=3335.21318914 | lender=24 borrower=25
+2026-02-27 18:37:53,725 [INFO] 📖 Book: rate=0.00025416 period=2 amount=3335.21318914 | lender=24 borrower=25
+2026-02-27 18:37:54,290 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:37:54,290 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:37:54,292 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:37:54,292 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:37:54,292 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:37:54,292 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:37:54,292 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:37:54,292 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:37:54,292 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:37:54,292 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:37:54,293 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:37:54,293 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:37:54,293 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:37:54,293 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:37:55,514 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:37:55,514 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:37:56,825 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:37:56,825 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:37:56,826 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:37:56,826 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:37:56,827 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:37:56,827 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:37:56,827 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:37:56,827 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:37:56,827 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:37:56,827 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:37:56,827 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:37:56,827 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:37:56,827 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:37:56,827 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:37:58,193 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:37:58,193 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:37:59,370 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:37:59,370 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:37:59,372 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:37:59,372 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:37:59,372 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:37:59,372 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:37:59,372 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:37:59,372 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:37:59,372 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:37:59,372 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:37:59,372 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:37:59,372 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:37:59,373 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:37:59,373 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:38:00,596 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:38:00,596 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:38:01,692 [INFO] 📩 Received: [44213, [0.00025416, 2, 0, 1]]...
+2026-02-27 18:38:01,692 [INFO] 📩 Received: [44213, [0.00025416, 2, 0, 1]]...
+2026-02-27 18:38:01,692 [INFO] 📖 Book: rate=0.00025416 period=2 amount=1 | lender=24 borrower=24
+2026-02-27 18:38:01,692 [INFO] 📖 Book: rate=0.00025416 period=2 amount=1 | lender=24 borrower=24
+2026-02-27 18:38:01,692 [INFO] 📩 Received: [44213, [8.052e-05, 2, 1, 300]]...
+2026-02-27 18:38:01,692 [INFO] 📩 Received: [44213, [8.052e-05, 2, 1, 300]]...
+2026-02-27 18:38:01,692 [INFO] 📖 Book: rate=0.00008052 period=2 amount=300 | lender=24 borrower=25
+2026-02-27 18:38:01,692 [INFO] 📖 Book: rate=0.00008052 period=2 amount=300 | lender=24 borrower=25
+2026-02-27 18:38:01,970 [INFO] 📩 Received: [44213, [8.052e-05, 2, 0, 1]]...
+2026-02-27 18:38:01,970 [INFO] 📩 Received: [44213, [8.052e-05, 2, 0, 1]]...
+2026-02-27 18:38:01,970 [INFO] 📖 Book: rate=0.00008052 period=2 amount=1 | lender=24 borrower=24
+2026-02-27 18:38:01,970 [INFO] 📖 Book: rate=0.00008052 period=2 amount=1 | lender=24 borrower=24
+2026-02-27 18:38:01,970 [INFO] 📩 Received: [44213, [0.00025416, 2, 1, 3335.21318914]]...
+2026-02-27 18:38:01,970 [INFO] 📩 Received: [44213, [0.00025416, 2, 1, 3335.21318914]]...
+2026-02-27 18:38:01,970 [INFO] 📖 Book: rate=0.00025416 period=2 amount=3335.21318914 | lender=24 borrower=25
+2026-02-27 18:38:01,970 [INFO] 📖 Book: rate=0.00025416 period=2 amount=3335.21318914 | lender=24 borrower=25
+2026-02-27 18:38:02,010 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:38:02,010 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:38:02,012 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:38:02,012 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:38:02,012 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:38:02,012 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:38:02,012 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:38:02,012 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:38:02,012 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:38:02,012 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:38:02,013 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:38:02,013 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:38:02,013 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:38:02,013 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:38:02,295 [INFO] 📩 Received: [44213, [0.0001, 2, 21, 3520]]...
+2026-02-27 18:38:02,295 [INFO] 📩 Received: [44213, [0.0001, 2, 21, 3520]]...
+2026-02-27 18:38:02,295 [INFO] 📖 Book: rate=0.00010000 period=2 amount=3520 | lender=24 borrower=25
+2026-02-27 18:38:02,295 [INFO] 📖 Book: rate=0.00010000 period=2 amount=3520 | lender=24 borrower=25
+2026-02-27 18:38:03,331 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:38:03,331 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:38:03,565 [INFO] 📩 Received: [0, 'hb']...
+2026-02-27 18:38:03,565 [INFO] 📩 Received: [0, 'hb']...
+2026-02-27 18:38:03,572 [INFO] 📩 Received: [44213, 'hb']...
+2026-02-27 18:38:03,572 [INFO] 📩 Received: [44213, 'hb']...
+2026-02-27 18:38:04,548 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:38:04,548 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:38:04,550 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:38:04,550 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:38:04,550 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:38:04,550 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:38:04,550 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:38:04,550 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:38:04,550 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:38:04,550 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:38:04,550 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:38:04,550 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:38:04,550 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:38:04,550 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:38:05,787 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:38:05,787 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:38:07,000 [INFO] 📩 Received: [44213, [8.858767123287673e-05, 2, 3, 5443]]...
+2026-02-27 18:38:07,000 [INFO] 📩 Received: [44213, [8.858767123287673e-05, 2, 3, 5443]]...
+2026-02-27 18:38:07,000 [INFO] 📖 Book: rate=0.00008859 period=2 amount=5443 | lender=24 borrower=25
+2026-02-27 18:38:07,000 [INFO] 📖 Book: rate=0.00008859 period=2 amount=5443 | lender=24 borrower=25
+2026-02-27 18:38:07,094 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:38:07,094 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:38:07,096 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:38:07,096 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:38:07,096 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:38:07,096 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:38:07,096 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:38:07,096 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:38:07,096 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:38:07,096 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:38:07,096 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:38:07,096 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:38:07,096 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:38:07,096 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:38:07,311 [INFO] 📩 Received: [44213, [0.00025416, 2, 0, 1]]...
+2026-02-27 18:38:07,311 [INFO] 📩 Received: [44213, [0.00025416, 2, 0, 1]]...
+2026-02-27 18:38:07,311 [INFO] 📖 Book: rate=0.00025416 period=2 amount=1 | lender=24 borrower=24
+2026-02-27 18:38:07,311 [INFO] 📖 Book: rate=0.00025416 period=2 amount=1 | lender=24 borrower=24
+2026-02-27 18:38:07,312 [INFO] 📩 Received: [44213, [8.078174657534247e-05, 2, 1, 5000]]...
+2026-02-27 18:38:07,312 [INFO] 📩 Received: [44213, [8.078174657534247e-05, 2, 1, 5000]]...
+2026-02-27 18:38:07,312 [INFO] 📖 Book: rate=0.00008078 period=2 amount=5000 | lender=24 borrower=25
+2026-02-27 18:38:07,312 [INFO] 📖 Book: rate=0.00008078 period=2 amount=5000 | lender=24 borrower=25
+2026-02-27 18:38:07,472 [INFO] 📩 Received: [44213, [8.672602739726028e-05, 2, 3, 1500]]...
+2026-02-27 18:38:07,472 [INFO] 📩 Received: [44213, [8.672602739726028e-05, 2, 3, 1500]]...
+2026-02-27 18:38:07,473 [INFO] 📖 Book: rate=0.00008673 period=2 amount=1500 | lender=24 borrower=25
+2026-02-27 18:38:07,473 [INFO] 📖 Book: rate=0.00008673 period=2 amount=1500 | lender=24 borrower=25
+2026-02-27 18:38:08,316 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:38:08,316 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:38:08,781 [INFO] 📩 Received: [44213, [0.00011145134383561645, 2, 0, 1]]...
+2026-02-27 18:38:08,781 [INFO] 📩 Received: [44213, [0.00011145134383561645, 2, 0, 1]]...
+2026-02-27 18:38:08,781 [INFO] 📖 Book: rate=0.00011145 period=2 amount=1 | lender=24 borrower=24
+2026-02-27 18:38:08,781 [INFO] 📖 Book: rate=0.00011145 period=2 amount=1 | lender=24 borrower=24
+2026-02-27 18:38:08,781 [INFO] 📩 Received: [44213, [0.00025416, 2, 1, 3335.21318914]]...
+2026-02-27 18:38:08,781 [INFO] 📩 Received: [44213, [0.00025416, 2, 1, 3335.21318914]]...
+2026-02-27 18:38:08,781 [INFO] 📖 Book: rate=0.00025416 period=2 amount=3335.21318914 | lender=24 borrower=25
+2026-02-27 18:38:08,781 [INFO] 📖 Book: rate=0.00025416 period=2 amount=3335.21318914 | lender=24 borrower=25
+2026-02-27 18:38:09,416 [INFO] 📩 Received: [44213, [8.672602739726028e-05, 2, 4, 2000]]...
+2026-02-27 18:38:09,416 [INFO] 📩 Received: [44213, [8.672602739726028e-05, 2, 4, 2000]]...
+2026-02-27 18:38:09,416 [INFO] 📖 Book: rate=0.00008673 period=2 amount=2000 | lender=24 borrower=25
+2026-02-27 18:38:09,416 [INFO] 📖 Book: rate=0.00008673 period=2 amount=2000 | lender=24 borrower=25
+2026-02-27 18:38:09,637 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:38:09,637 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:38:09,638 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:38:09,638 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:38:09,639 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:38:09,639 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:38:09,639 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:38:09,639 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:38:09,639 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:38:09,639 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:38:09,639 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:38:09,639 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:38:09,639 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:38:09,639 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:38:10,991 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:38:10,991 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:38:12,279 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:38:12,279 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:38:12,281 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:38:12,281 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:38:12,281 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:38:12,281 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:38:12,281 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:38:12,281 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:38:12,281 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:38:12,281 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:38:12,281 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:38:12,281 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:38:12,281 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:38:12,281 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:38:12,613 [INFO] 📩 Received: [44213, [0.00025416, 2, 0, 1]]...
+2026-02-27 18:38:12,613 [INFO] 📩 Received: [44213, [0.00025416, 2, 0, 1]]...
+2026-02-27 18:38:12,613 [INFO] 📖 Book: rate=0.00025416 period=2 amount=1 | lender=24 borrower=24
+2026-02-27 18:38:12,613 [INFO] 📖 Book: rate=0.00025416 period=2 amount=1 | lender=24 borrower=24
+2026-02-27 18:38:12,613 [INFO] 📩 Received: [44213, [0.00014332, 2, 1, 1734]]...
+2026-02-27 18:38:12,613 [INFO] 📩 Received: [44213, [0.00014332, 2, 1, 1734]]...
+2026-02-27 18:38:12,613 [INFO] 📖 Book: rate=0.00014332 period=2 amount=1734 | lender=24 borrower=25
+2026-02-27 18:38:12,613 [INFO] 📖 Book: rate=0.00014332 period=2 amount=1734 | lender=24 borrower=25
+2026-02-27 18:38:13,395 [INFO] 📩 Received: [44213, [0.000249041095890411, 2, 0, 1]]...
+2026-02-27 18:38:13,395 [INFO] 📩 Received: [44213, [0.000249041095890411, 2, 0, 1]]...
+2026-02-27 18:38:13,395 [INFO] 📖 Book: rate=0.00024904 period=2 amount=1 | lender=24 borrower=24
+2026-02-27 18:38:13,395 [INFO] 📖 Book: rate=0.00024904 period=2 amount=1 | lender=24 borrower=24
+2026-02-27 18:38:13,395 [INFO] 📩 Received: [44213, [0.0001436, 2, 1, 726]]...
+2026-02-27 18:38:13,395 [INFO] 📩 Received: [44213, [0.0001436, 2, 1, 726]]...
+2026-02-27 18:38:13,395 [INFO] 📖 Book: rate=0.00014360 period=2 amount=726 | lender=24 borrower=25
+2026-02-27 18:38:13,395 [INFO] 📖 Book: rate=0.00014360 period=2 amount=726 | lender=24 borrower=25
+2026-02-27 18:38:13,597 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:38:13,597 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:38:14,908 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:38:14,908 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:38:14,909 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:38:14,909 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:38:14,910 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:38:14,910 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:38:14,910 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:38:14,910 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:38:14,910 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:38:14,910 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:38:14,910 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:38:14,910 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:38:14,910 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:38:14,910 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:38:16,468 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:38:16,468 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:38:17,568 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:38:17,568 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:38:17,569 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:38:17,569 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:38:17,570 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:38:17,570 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:38:17,570 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:38:17,570 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:38:17,570 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:38:17,570 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:38:17,570 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:38:17,570 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:38:17,570 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:38:17,570 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:38:18,576 [INFO] 📩 Received: [0, 'hb']...
+2026-02-27 18:38:18,576 [INFO] 📩 Received: [0, 'hb']...
+2026-02-27 18:38:18,576 [INFO] 📩 Received: [44213, 'hb']...
+2026-02-27 18:38:18,576 [INFO] 📩 Received: [44213, 'hb']...
+2026-02-27 18:38:19,125 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:38:19,125 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:38:20,216 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:38:20,216 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:38:20,218 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:38:20,218 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:38:20,218 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:38:20,218 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:38:20,218 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:38:20,218 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:38:20,218 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:38:20,218 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:38:20,218 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:38:20,218 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:38:20,219 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:38:20,219 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:38:21,454 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:38:21,454 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:38:21,930 [INFO] 📩 Received: [44213, [0.0002465753424657534, 2, 0, 1]]...
+2026-02-27 18:38:21,930 [INFO] 📩 Received: [44213, [0.0002465753424657534, 2, 0, 1]]...
+2026-02-27 18:38:21,930 [INFO] 📖 Book: rate=0.00024658 period=2 amount=1 | lender=24 borrower=24
+2026-02-27 18:38:21,930 [INFO] 📖 Book: rate=0.00024658 period=2 amount=1 | lender=24 borrower=24
+2026-02-27 18:38:21,930 [INFO] 📩 Received: [44213, [0.000249041095890411, 2, 1, 500]]...
+2026-02-27 18:38:21,930 [INFO] 📩 Received: [44213, [0.000249041095890411, 2, 1, 500]]...
+2026-02-27 18:38:21,930 [INFO] 📖 Book: rate=0.00024904 period=2 amount=500 | lender=24 borrower=25
+2026-02-27 18:38:21,930 [INFO] 📖 Book: rate=0.00024904 period=2 amount=500 | lender=24 borrower=25
+2026-02-27 18:38:22,757 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:38:22,757 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:38:22,759 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:38:22,759 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:38:22,759 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:38:22,759 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:38:22,759 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:38:22,759 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:38:22,759 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:38:22,759 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:38:22,759 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:38:22,759 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:38:22,759 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:38:22,759 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:38:24,090 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:38:24,090 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:38:25,393 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:38:25,393 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:38:25,395 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:38:25,395 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:38:25,395 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:38:25,395 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:38:25,395 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:38:25,395 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:38:25,395 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:38:25,395 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:38:25,395 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:38:25,395 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:38:25,395 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:38:25,395 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:38:26,672 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:38:26,672 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:38:28,033 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:38:28,033 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:38:28,035 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:38:28,035 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:38:28,035 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:38:28,035 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:38:28,035 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:38:28,035 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:38:28,035 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:38:28,035 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:38:28,035 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:38:28,035 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:38:28,035 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:38:28,035 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:38:29,288 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:38:29,288 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:38:30,058 [INFO] 📩 Received: [44213, [0.000249041095890411, 2, 0, 1]]...
+2026-02-27 18:38:30,058 [INFO] 📩 Received: [44213, [0.000249041095890411, 2, 0, 1]]...
+2026-02-27 18:38:30,058 [INFO] 📖 Book: rate=0.00024904 period=2 amount=1 | lender=24 borrower=24
+2026-02-27 18:38:30,058 [INFO] 📖 Book: rate=0.00024904 period=2 amount=1 | lender=24 borrower=24
+2026-02-27 18:38:30,058 [INFO] 📩 Received: [44213, [0.0002465753424657534, 2, 1, 150]]...
+2026-02-27 18:38:30,058 [INFO] 📩 Received: [44213, [0.0002465753424657534, 2, 1, 150]]...
+2026-02-27 18:38:30,058 [INFO] 📖 Book: rate=0.00024658 period=2 amount=150 | lender=24 borrower=25
+2026-02-27 18:38:30,058 [INFO] 📖 Book: rate=0.00024658 period=2 amount=150 | lender=24 borrower=25
+2026-02-27 18:38:30,669 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:38:30,669 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:38:30,671 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:38:30,671 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:38:30,671 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:38:30,671 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:38:30,671 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:38:30,671 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:38:30,671 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:38:30,671 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:38:30,671 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:38:30,671 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:38:30,671 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:38:30,671 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:38:31,899 [INFO] 📩 Received: [44213, [0.00014332, 2, 0, 1]]...
+2026-02-27 18:38:31,899 [INFO] 📩 Received: [44213, [0.00014332, 2, 0, 1]]...
+2026-02-27 18:38:31,899 [INFO] 📖 Book: rate=0.00014332 period=2 amount=1 | lender=24 borrower=24
+2026-02-27 18:38:31,899 [INFO] 📖 Book: rate=0.00014332 period=2 amount=1 | lender=24 borrower=24
+2026-02-27 18:38:31,899 [INFO] 📩 Received: [44213, [0.000249041095890411, 2, 1, 500]]...
+2026-02-27 18:38:31,899 [INFO] 📩 Received: [44213, [0.000249041095890411, 2, 1, 500]]...
+2026-02-27 18:38:31,899 [INFO] 📖 Book: rate=0.00024904 period=2 amount=500 | lender=24 borrower=25
+2026-02-27 18:38:31,899 [INFO] 📖 Book: rate=0.00024904 period=2 amount=500 | lender=24 borrower=25
+2026-02-27 18:38:31,987 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:38:31,987 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:38:32,400 [INFO] 📩 Received: [44213, [0.0001436, 2, 0, 1]]...
+2026-02-27 18:38:32,400 [INFO] 📩 Received: [44213, [0.0001436, 2, 0, 1]]...
+2026-02-27 18:38:32,400 [INFO] 📖 Book: rate=0.00014360 period=2 amount=1 | lender=24 borrower=24
+2026-02-27 18:38:32,400 [INFO] 📖 Book: rate=0.00014360 period=2 amount=1 | lender=24 borrower=24
+2026-02-27 18:38:32,400 [INFO] 📩 Received: [44213, [0.00025416, 2, 1, 3335.21318914]]...
+2026-02-27 18:38:32,400 [INFO] 📩 Received: [44213, [0.00025416, 2, 1, 3335.21318914]]...
+2026-02-27 18:38:32,400 [INFO] 📖 Book: rate=0.00025416 period=2 amount=3335.21318914 | lender=24 borrower=25
+2026-02-27 18:38:32,400 [INFO] 📖 Book: rate=0.00025416 period=2 amount=3335.21318914 | lender=24 borrower=25
+2026-02-27 18:38:33,265 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:38:33,265 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:38:33,267 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:38:33,267 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:38:33,267 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:38:33,267 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:38:33,267 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:38:33,267 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:38:33,267 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:38:33,267 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:38:33,267 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:38:33,267 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:38:33,267 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:38:33,267 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:38:33,563 [INFO] 📩 Received: [0, 'hb']...
+2026-02-27 18:38:33,563 [INFO] 📩 Received: [0, 'hb']...
+2026-02-27 18:38:33,564 [INFO] 📩 Received: [44213, 'hb']...
+2026-02-27 18:38:33,564 [INFO] 📩 Received: [44213, 'hb']...
+2026-02-27 18:38:34,496 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:38:34,496 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:38:35,401 [INFO] 📩 Received: [44213, [0.0001, 2, 20, 3020]]...
+2026-02-27 18:38:35,401 [INFO] 📩 Received: [44213, [0.0001, 2, 20, 3020]]...
+2026-02-27 18:38:35,401 [INFO] 📖 Book: rate=0.00010000 period=2 amount=3020 | lender=24 borrower=25
+2026-02-27 18:38:35,401 [INFO] 📖 Book: rate=0.00010000 period=2 amount=3020 | lender=24 borrower=25
+2026-02-27 18:38:35,811 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:38:35,811 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:38:35,813 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:38:35,813 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:38:35,813 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:38:35,813 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:38:35,813 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:38:35,813 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:38:35,813 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:38:35,813 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:38:35,813 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:38:35,813 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:38:35,813 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:38:35,813 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:38:36,301 [INFO] 📩 Received: [44213, [0.00025416, 2, 0, 1]]...
+2026-02-27 18:38:36,301 [INFO] 📩 Received: [44213, [0.00025416, 2, 0, 1]]...
+2026-02-27 18:38:36,302 [INFO] 📖 Book: rate=0.00025416 period=2 amount=1 | lender=24 borrower=24
+2026-02-27 18:38:36,302 [INFO] 📖 Book: rate=0.00025416 period=2 amount=1 | lender=24 borrower=24
+2026-02-27 18:38:36,302 [INFO] 📩 Received: [44213, [8.85890410958904e-05, 2, 1, 500]]...
+2026-02-27 18:38:36,302 [INFO] 📩 Received: [44213, [8.85890410958904e-05, 2, 1, 500]]...
+2026-02-27 18:38:36,302 [INFO] 📖 Book: rate=0.00008859 period=2 amount=500 | lender=24 borrower=25
+2026-02-27 18:38:36,302 [INFO] 📖 Book: rate=0.00008859 period=2 amount=500 | lender=24 borrower=25
+2026-02-27 18:38:37,046 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:38:37,046 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:38:38,349 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:38:38,349 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:38:38,351 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:38:38,351 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:38:38,351 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:38:38,351 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:38:38,351 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:38:38,351 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:38:38,351 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:38:38,351 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:38:38,351 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:38:38,351 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:38:38,351 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:38:38,351 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:38:39,574 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:38:39,574 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:38:41,012 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:38:41,012 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:38:41,014 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:38:41,014 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:38:41,014 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:38:41,014 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:38:41,014 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:38:41,014 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:38:41,014 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:38:41,014 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:38:41,014 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:38:41,014 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:38:41,014 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:38:41,014 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:38:41,241 [INFO] 📩 Received: [44213, [0.000109, 2, 0, 1]]...
+2026-02-27 18:38:41,241 [INFO] 📩 Received: [44213, [0.000109, 2, 0, 1]]...
+2026-02-27 18:38:41,241 [INFO] 📖 Book: rate=0.00010900 period=2 amount=1 | lender=24 borrower=24
+2026-02-27 18:38:41,241 [INFO] 📖 Book: rate=0.00010900 period=2 amount=1 | lender=24 borrower=24
+2026-02-27 18:38:41,241 [INFO] 📩 Received: [44213, [0.00025416, 2, 1, 3335.21318914]]...
+2026-02-27 18:38:41,241 [INFO] 📩 Received: [44213, [0.00025416, 2, 1, 3335.21318914]]...
+2026-02-27 18:38:41,241 [INFO] 📖 Book: rate=0.00025416 period=2 amount=3335.21318914 | lender=24 borrower=25
+2026-02-27 18:38:41,241 [INFO] 📖 Book: rate=0.00025416 period=2 amount=3335.21318914 | lender=24 borrower=25
+2026-02-27 18:38:42,257 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:38:42,257 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:38:43,657 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:38:43,657 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:38:43,658 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:38:43,658 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:38:43,659 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:38:43,659 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:38:43,659 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:38:43,659 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:38:43,659 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:38:43,659 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:38:43,659 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:38:43,659 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:38:43,659 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:38:43,659 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:38:44,886 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:38:44,886 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:38:46,188 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:38:46,188 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:38:46,190 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:38:46,190 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:38:46,190 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:38:46,190 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:38:46,190 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:38:46,190 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:38:46,190 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:38:46,190 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:38:46,190 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:38:46,190 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:38:46,191 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:38:46,191 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:38:46,333 [INFO] 📩 Received: [44213, [0.00013774, 2, 0, 1]]...
+2026-02-27 18:38:46,333 [INFO] 📩 Received: [44213, [0.00013774, 2, 0, 1]]...
+2026-02-27 18:38:46,333 [INFO] 📖 Book: rate=0.00013774 period=2 amount=1 | lender=24 borrower=24
+2026-02-27 18:38:46,333 [INFO] 📖 Book: rate=0.00013774 period=2 amount=1 | lender=24 borrower=24
+2026-02-27 18:38:46,333 [INFO] 📩 Received: [44213, [0.0002589041095890411, 2, 1, 150]]...
+2026-02-27 18:38:46,333 [INFO] 📩 Received: [44213, [0.0002589041095890411, 2, 1, 150]]...
+2026-02-27 18:38:46,333 [INFO] 📖 Book: rate=0.00025890 period=2 amount=150 | lender=24 borrower=25
+2026-02-27 18:38:46,333 [INFO] 📖 Book: rate=0.00025890 period=2 amount=150 | lender=24 borrower=25
+2026-02-27 18:38:47,449 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:38:47,449 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:38:48,564 [INFO] 📩 Received: [0, 'hb']...
+2026-02-27 18:38:48,564 [INFO] 📩 Received: [0, 'hb']...
+2026-02-27 18:38:48,565 [INFO] 📩 Received: [44213, 'hb']...
+2026-02-27 18:38:48,565 [INFO] 📩 Received: [44213, 'hb']...
+2026-02-27 18:38:48,728 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:38:48,728 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:38:48,729 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:38:48,729 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:38:48,730 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:38:48,730 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:38:48,730 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:38:48,730 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:38:48,730 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:38:48,730 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:38:48,730 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:38:48,730 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:38:48,730 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:38:48,730 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:38:49,756 [INFO] 📩 Received: [44213, [0.0002589041095890411, 2, 0, 1]]...
+2026-02-27 18:38:49,756 [INFO] 📩 Received: [44213, [0.0002589041095890411, 2, 0, 1]]...
+2026-02-27 18:38:49,756 [INFO] 📖 Book: rate=0.00025890 period=2 amount=1 | lender=24 borrower=24
+2026-02-27 18:38:49,756 [INFO] 📖 Book: rate=0.00025890 period=2 amount=1 | lender=24 borrower=24
+2026-02-27 18:38:49,756 [INFO] 📩 Received: [44213, [0.00011016965338150685, 2, 1, 250]]...
+2026-02-27 18:38:49,756 [INFO] 📩 Received: [44213, [0.00011016965338150685, 2, 1, 250]]...
+2026-02-27 18:38:49,756 [INFO] 📖 Book: rate=0.00011017 period=2 amount=250 | lender=24 borrower=25
+2026-02-27 18:38:49,756 [INFO] 📖 Book: rate=0.00011017 period=2 amount=250 | lender=24 borrower=25
+2026-02-27 18:38:49,972 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:38:49,972 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:38:51,277 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:38:51,277 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:38:51,278 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:38:51,278 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:38:51,279 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:38:51,279 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:38:51,279 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:38:51,279 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:38:51,279 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:38:51,279 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:38:51,279 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:38:51,279 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:38:51,279 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:38:51,279 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:38:52,606 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:38:52,606 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:38:53,909 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:38:53,909 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:38:53,910 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:38:53,910 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:38:53,911 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:38:53,911 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:38:53,911 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:38:53,911 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:38:53,911 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:38:53,911 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:38:53,911 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:38:53,911 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:38:53,911 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:38:53,911 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:38:55,244 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:38:55,244 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:38:56,199 [INFO] 📩 Received: [44213, [0.00019595, 2, 0, 1]]...
+2026-02-27 18:38:56,199 [INFO] 📩 Received: [44213, [0.00019595, 2, 0, 1]]...
+2026-02-27 18:38:56,199 [INFO] 📖 Book: rate=0.00019595 period=2 amount=1 | lender=24 borrower=24
+2026-02-27 18:38:56,199 [INFO] 📖 Book: rate=0.00019595 period=2 amount=1 | lender=24 borrower=24
+2026-02-27 18:38:56,199 [INFO] 📩 Received: [44213, [0.0002589041095890411, 2, 1, 150]]...
+2026-02-27 18:38:56,199 [INFO] 📩 Received: [44213, [0.0002589041095890411, 2, 1, 150]]...
+2026-02-27 18:38:56,199 [INFO] 📖 Book: rate=0.00025890 period=2 amount=150 | lender=24 borrower=25
+2026-02-27 18:38:56,199 [INFO] 📖 Book: rate=0.00025890 period=2 amount=150 | lender=24 borrower=25
+2026-02-27 18:38:56,570 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:38:56,570 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:38:56,572 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:38:56,572 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:38:56,572 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:38:56,572 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:38:56,572 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:38:56,572 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:38:56,572 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:38:56,572 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:38:56,572 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:38:56,572 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:38:56,572 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:38:56,572 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:38:57,922 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:38:57,922 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:38:59,108 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:38:59,108 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:38:59,109 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:38:59,109 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:38:59,110 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:38:59,110 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:38:59,110 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:38:59,110 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:38:59,110 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:38:59,110 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:38:59,110 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:38:59,110 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:38:59,110 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:38:59,110 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:39:00,136 [INFO] 📩 Received: [44213, [0.0002589041095890411, 2, 0, 1]]...
+2026-02-27 18:39:00,136 [INFO] 📩 Received: [44213, [0.0002589041095890411, 2, 0, 1]]...
+2026-02-27 18:39:00,136 [INFO] 📖 Book: rate=0.00025890 period=2 amount=1 | lender=24 borrower=24
+2026-02-27 18:39:00,136 [INFO] 📖 Book: rate=0.00025890 period=2 amount=1 | lender=24 borrower=24
+2026-02-27 18:39:00,136 [INFO] 📩 Received: [44213, [0.00019082, 2, 1, 200.139566]]...
+2026-02-27 18:39:00,136 [INFO] 📩 Received: [44213, [0.00019082, 2, 1, 200.139566]]...
+2026-02-27 18:39:00,136 [INFO] 📖 Book: rate=0.00019082 period=2 amount=200.139566 | lender=24 borrower=25
+2026-02-27 18:39:00,136 [INFO] 📖 Book: rate=0.00019082 period=2 amount=200.139566 | lender=24 borrower=25
+2026-02-27 18:39:00,366 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:39:00,366 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:39:01,256 [INFO] 📩 Received: [44213, [0.00025416, 2, 0, 1]]...
+2026-02-27 18:39:01,256 [INFO] 📩 Received: [44213, [0.00025416, 2, 0, 1]]...
+2026-02-27 18:39:01,256 [INFO] 📖 Book: rate=0.00025416 period=2 amount=1 | lender=24 borrower=24
+2026-02-27 18:39:01,256 [INFO] 📖 Book: rate=0.00025416 period=2 amount=1 | lender=24 borrower=24
+2026-02-27 18:39:01,256 [INFO] 📩 Received: [44213, [0.0002589041095890411, 2, 1, 150]]...
+2026-02-27 18:39:01,256 [INFO] 📩 Received: [44213, [0.0002589041095890411, 2, 1, 150]]...
+2026-02-27 18:39:01,256 [INFO] 📖 Book: rate=0.00025890 period=2 amount=150 | lender=24 borrower=25
+2026-02-27 18:39:01,256 [INFO] 📖 Book: rate=0.00025890 period=2 amount=150 | lender=24 borrower=25
+2026-02-27 18:39:01,648 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:39:01,648 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:39:01,650 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:39:01,650 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:39:01,650 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:39:01,650 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:39:01,650 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:39:01,650 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:39:01,650 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:39:01,650 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:39:01,650 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:39:01,650 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:39:01,650 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:39:01,650 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:39:02,759 [INFO] 📩 Received: [44213, [0.0002589041095890411, 2, 0, 1]]...
+2026-02-27 18:39:02,759 [INFO] 📩 Received: [44213, [0.0002589041095890411, 2, 0, 1]]...
+2026-02-27 18:39:02,759 [INFO] 📖 Book: rate=0.00025890 period=2 amount=1 | lender=24 borrower=24
+2026-02-27 18:39:02,759 [INFO] 📖 Book: rate=0.00025890 period=2 amount=1 | lender=24 borrower=24
+2026-02-27 18:39:02,759 [INFO] 📩 Received: [44213, [8.858e-05, 2, 1, 420]]...
+2026-02-27 18:39:02,759 [INFO] 📩 Received: [44213, [8.858e-05, 2, 1, 420]]...
+2026-02-27 18:39:02,759 [INFO] 📖 Book: rate=0.00008858 period=2 amount=420 | lender=24 borrower=25
+2026-02-27 18:39:02,759 [INFO] 📖 Book: rate=0.00008858 period=2 amount=420 | lender=24 borrower=25
+2026-02-27 18:39:02,870 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:39:02,870 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:39:03,564 [INFO] 📩 Received: [0, 'hb']...
+2026-02-27 18:39:03,564 [INFO] 📩 Received: [0, 'hb']...
+2026-02-27 18:39:03,565 [INFO] 📩 Received: [44213, 'hb']...
+2026-02-27 18:39:03,565 [INFO] 📩 Received: [44213, 'hb']...
+2026-02-27 18:39:03,617 [INFO] 📩 Received: [44213, [0.000249041095890411, 2, 0, 1]]...
+2026-02-27 18:39:03,617 [INFO] 📩 Received: [44213, [0.000249041095890411, 2, 0, 1]]...
+2026-02-27 18:39:03,617 [INFO] 📖 Book: rate=0.00024904 period=2 amount=1 | lender=24 borrower=24
+2026-02-27 18:39:03,617 [INFO] 📖 Book: rate=0.00024904 period=2 amount=1 | lender=24 borrower=24
+2026-02-27 18:39:03,617 [INFO] 📩 Received: [44213, [9.743e-05, 2, 1, 587]]...
+2026-02-27 18:39:03,617 [INFO] 📩 Received: [44213, [9.743e-05, 2, 1, 587]]...
+2026-02-27 18:39:03,617 [INFO] 📖 Book: rate=0.00009743 period=2 amount=587 | lender=24 borrower=25
+2026-02-27 18:39:03,617 [INFO] 📖 Book: rate=0.00009743 period=2 amount=587 | lender=24 borrower=25
+2026-02-27 18:39:04,061 [INFO] 📩 Received: [44213, [8.858e-05, 2, 2, 675]]...
+2026-02-27 18:39:04,061 [INFO] 📩 Received: [44213, [8.858e-05, 2, 2, 675]]...
+2026-02-27 18:39:04,061 [INFO] 📖 Book: rate=0.00008858 period=2 amount=675 | lender=24 borrower=25
+2026-02-27 18:39:04,061 [INFO] 📖 Book: rate=0.00008858 period=2 amount=675 | lender=24 borrower=25
+2026-02-27 18:39:04,181 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:39:04,181 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:39:04,182 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:39:04,182 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:39:04,182 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:39:04,182 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:39:04,183 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:39:04,183 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:39:04,183 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:39:04,183 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:39:04,183 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:39:04,183 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:39:04,183 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:39:04,183 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:39:04,360 [INFO] 📩 Received: [44213, [0.0002465753424657534, 2, 0, 1]]...
+2026-02-27 18:39:04,360 [INFO] 📩 Received: [44213, [0.0002465753424657534, 2, 0, 1]]...
+2026-02-27 18:39:04,361 [INFO] 📖 Book: rate=0.00024658 period=2 amount=1 | lender=24 borrower=24
+2026-02-27 18:39:04,361 [INFO] 📖 Book: rate=0.00024658 period=2 amount=1 | lender=24 borrower=24
+2026-02-27 18:39:04,361 [INFO] 📩 Received: [44213, [0.00010718, 2, 1, 507]]...
+2026-02-27 18:39:04,361 [INFO] 📩 Received: [44213, [0.00010718, 2, 1, 507]]...
+2026-02-27 18:39:04,361 [INFO] 📖 Book: rate=0.00010718 period=2 amount=507 | lender=24 borrower=25
+2026-02-27 18:39:04,361 [INFO] 📖 Book: rate=0.00010718 period=2 amount=507 | lender=24 borrower=25
+2026-02-27 18:39:04,954 [INFO] 📩 Received: [44213, [9.743e-05, 2, 2, 918]]...
+2026-02-27 18:39:04,954 [INFO] 📩 Received: [44213, [9.743e-05, 2, 2, 918]]...
+2026-02-27 18:39:04,954 [INFO] 📖 Book: rate=0.00009743 period=2 amount=918 | lender=24 borrower=25
+2026-02-27 18:39:04,954 [INFO] 📖 Book: rate=0.00009743 period=2 amount=918 | lender=24 borrower=25
+2026-02-27 18:39:05,400 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:39:05,400 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:39:06,713 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:39:06,713 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:39:06,715 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:39:06,715 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:39:06,715 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:39:06,715 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:39:06,715 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:39:06,715 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:39:06,715 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:39:06,715 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:39:06,715 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:39:06,715 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:39:06,715 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:39:06,715 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:39:07,172 [INFO] 📩 Received: [44213, [8.053424657534247e-05, 2, 1, 3365.6369]]...
+2026-02-27 18:39:07,172 [INFO] 📩 Received: [44213, [8.053424657534247e-05, 2, 1, 3365.6369]]...
+2026-02-27 18:39:07,172 [INFO] 📖 Book: rate=0.00008053 period=2 amount=3365.6369 | lender=24 borrower=25
+2026-02-27 18:39:07,172 [INFO] 📖 Book: rate=0.00008053 period=2 amount=3365.6369 | lender=24 borrower=25
+2026-02-27 18:39:07,768 [INFO] 📩 Received: [44213, [0.00021965, 2, 0, 1]]...
+2026-02-27 18:39:07,768 [INFO] 📩 Received: [44213, [0.00021965, 2, 0, 1]]...
+2026-02-27 18:39:07,768 [INFO] 📖 Book: rate=0.00021965 period=2 amount=1 | lender=24 borrower=24
+2026-02-27 18:39:07,768 [INFO] 📖 Book: rate=0.00021965 period=2 amount=1 | lender=24 borrower=24
+2026-02-27 18:39:07,768 [INFO] 📩 Received: [44213, [7.953424657534247e-05, 2, 1, 1991134.93253808]]...
+2026-02-27 18:39:07,768 [INFO] 📩 Received: [44213, [7.953424657534247e-05, 2, 1, 1991134.93253808]]...
+2026-02-27 18:39:07,768 [INFO] 📖 Book: rate=0.00007953 period=2 amount=1991134.93253808 | lender=24 borrower=25
+2026-02-27 18:39:07,768 [INFO] 📖 Book: rate=0.00007953 period=2 amount=1991134.93253808 | lender=24 borrower=25
+2026-02-27 18:39:07,935 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:39:07,935 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:39:07,967 [INFO] 📩 Received: [44213, [7.953424657534247e-05, 2, 1, 1971134.91253808]]...
+2026-02-27 18:39:07,967 [INFO] 📩 Received: [44213, [7.953424657534247e-05, 2, 1, 1971134.91253808]]...
+2026-02-27 18:39:07,968 [INFO] 📖 Book: rate=0.00007953 period=2 amount=1971134.91253808 | lender=24 borrower=25
+2026-02-27 18:39:07,968 [INFO] 📖 Book: rate=0.00007953 period=2 amount=1971134.91253808 | lender=24 borrower=25
+2026-02-27 18:39:08,162 [INFO] 📩 Received: [44213, [7.953424657534247e-05, 2, 1, 1896134.83253808]]...
+2026-02-27 18:39:08,162 [INFO] 📩 Received: [44213, [7.953424657534247e-05, 2, 1, 1896134.83253808]]...
+2026-02-27 18:39:08,163 [INFO] 📖 Book: rate=0.00007953 period=2 amount=1896134.83253808 | lender=24 borrower=25
+2026-02-27 18:39:08,163 [INFO] 📖 Book: rate=0.00007953 period=2 amount=1896134.83253808 | lender=24 borrower=25
+2026-02-27 18:39:08,332 [INFO] 📩 Received: [44213, [7.953424657534247e-05, 2, 1, 1866134.77253808]]...
+2026-02-27 18:39:08,332 [INFO] 📩 Received: [44213, [7.953424657534247e-05, 2, 1, 1866134.77253808]]...
+2026-02-27 18:39:08,332 [INFO] 📖 Book: rate=0.00007953 period=2 amount=1866134.77253808 | lender=24 borrower=25
+2026-02-27 18:39:08,332 [INFO] 📖 Book: rate=0.00007953 period=2 amount=1866134.77253808 | lender=24 borrower=25
+2026-02-27 18:39:09,263 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:39:09,263 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:39:09,264 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:39:09,264 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:39:09,265 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:39:09,265 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:39:09,265 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:39:09,265 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:39:09,265 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:39:09,265 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:39:09,265 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:39:09,265 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:39:09,265 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:39:09,265 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:39:10,517 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:39:10,517 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:39:11,819 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:39:11,819 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:39:11,820 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:39:11,820 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:39:11,820 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:39:11,820 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:39:11,820 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:39:11,820 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:39:11,820 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:39:11,820 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:39:11,821 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:39:11,821 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:39:11,821 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:39:11,821 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:39:12,069 [INFO] 📩 Received: [44213, [8.672602739726028e-05, 2, 3, 1500]]...
+2026-02-27 18:39:12,069 [INFO] 📩 Received: [44213, [8.672602739726028e-05, 2, 3, 1500]]...
+2026-02-27 18:39:12,069 [INFO] 📖 Book: rate=0.00008673 period=2 amount=1500 | lender=24 borrower=25
+2026-02-27 18:39:12,069 [INFO] 📖 Book: rate=0.00008673 period=2 amount=1500 | lender=24 borrower=25
+2026-02-27 18:39:13,069 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:39:13,069 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:39:13,643 [INFO] 📩 Received: [44213, [0.00019778, 2, 0, 1]]...
+2026-02-27 18:39:13,643 [INFO] 📩 Received: [44213, [0.00019778, 2, 0, 1]]...
+2026-02-27 18:39:13,643 [INFO] 📖 Book: rate=0.00019778 period=2 amount=1 | lender=24 borrower=24
+2026-02-27 18:39:13,643 [INFO] 📖 Book: rate=0.00019778 period=2 amount=1 | lender=24 borrower=24
+2026-02-27 18:39:13,643 [INFO] 📩 Received: [44213, [0.00012252, 2, 1, 303]]...
+2026-02-27 18:39:13,643 [INFO] 📩 Received: [44213, [0.00012252, 2, 1, 303]]...
+2026-02-27 18:39:13,643 [INFO] 📖 Book: rate=0.00012252 period=2 amount=303 | lender=24 borrower=25
+2026-02-27 18:39:13,643 [INFO] 📖 Book: rate=0.00012252 period=2 amount=303 | lender=24 borrower=25
+2026-02-27 18:39:13,971 [INFO] 📩 Received: [44213, [8.672602739726028e-05, 2, 4, 2000]]...
+2026-02-27 18:39:13,971 [INFO] 📩 Received: [44213, [8.672602739726028e-05, 2, 4, 2000]]...
+2026-02-27 18:39:13,971 [INFO] 📖 Book: rate=0.00008673 period=2 amount=2000 | lender=24 borrower=25
+2026-02-27 18:39:13,971 [INFO] 📖 Book: rate=0.00008673 period=2 amount=2000 | lender=24 borrower=25
+2026-02-27 18:39:14,367 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:39:14,367 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:39:14,369 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:39:14,369 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:39:14,369 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:39:14,369 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:39:14,369 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:39:14,369 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:39:14,369 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:39:14,369 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:39:14,369 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:39:14,369 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:39:14,369 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:39:14,369 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:39:14,876 [INFO] 📩 Received: [44213, [0.00019082, 2, 0, 1]]...
+2026-02-27 18:39:14,876 [INFO] 📩 Received: [44213, [0.00019082, 2, 0, 1]]...
+2026-02-27 18:39:14,876 [INFO] 📖 Book: rate=0.00019082 period=2 amount=1 | lender=24 borrower=24
+2026-02-27 18:39:14,876 [INFO] 📖 Book: rate=0.00019082 period=2 amount=1 | lender=24 borrower=24
+2026-02-27 18:39:14,876 [INFO] 📩 Received: [44213, [0.00012277, 2, 1, 214]]...
+2026-02-27 18:39:14,876 [INFO] 📩 Received: [44213, [0.00012277, 2, 1, 214]]...
+2026-02-27 18:39:14,876 [INFO] 📖 Book: rate=0.00012277 period=2 amount=214 | lender=24 borrower=25
+2026-02-27 18:39:14,876 [INFO] 📖 Book: rate=0.00012277 period=2 amount=214 | lender=24 borrower=25
+2026-02-27 18:39:15,674 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:39:15,674 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:39:16,901 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:39:16,901 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:39:16,902 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:39:16,902 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:39:16,902 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:39:16,902 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:39:16,903 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:39:16,903 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:39:16,903 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:39:16,903 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:39:16,903 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:39:16,903 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:39:16,903 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:39:16,903 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:39:17,180 [INFO] 📩 Received: [44213, [0.00013698630136986303, 2, 3, 1555.40539763]]...
+2026-02-27 18:39:17,180 [INFO] 📩 Received: [44213, [0.00013698630136986303, 2, 3, 1555.40539763]]...
+2026-02-27 18:39:17,180 [INFO] 📖 Book: rate=0.00013699 period=2 amount=1555.40539763 | lender=24 borrower=25
+2026-02-27 18:39:17,180 [INFO] 📖 Book: rate=0.00013699 period=2 amount=1555.40539763 | lender=24 borrower=25
+2026-02-27 18:39:18,249 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:39:18,249 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:39:18,565 [INFO] 📩 Received: [0, 'hb']...
+2026-02-27 18:39:18,565 [INFO] 📩 Received: [0, 'hb']...
+2026-02-27 18:39:18,565 [INFO] 📩 Received: [44213, 'hb']...
+2026-02-27 18:39:18,565 [INFO] 📩 Received: [44213, 'hb']...
+2026-02-27 18:39:19,526 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:39:19,526 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:39:19,528 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:39:19,528 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:39:19,528 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:39:19,528 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:39:19,528 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:39:19,528 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:39:19,528 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:39:19,528 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:39:19,528 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:39:19,528 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:39:19,529 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:39:19,529 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:39:20,879 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:39:20,879 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:39:22,185 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:39:22,185 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:39:22,186 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:39:22,186 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:39:22,186 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:39:22,186 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:39:22,186 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:39:22,186 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:39:22,186 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:39:22,186 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:39:22,187 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:39:22,187 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:39:22,187 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:39:22,187 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:39:22,588 [INFO] 📩 Received: [44213, [8.672602739726028e-05, 2, 5, 2577.7227958]]...
+2026-02-27 18:39:22,588 [INFO] 📩 Received: [44213, [8.672602739726028e-05, 2, 5, 2577.7227958]]...
+2026-02-27 18:39:22,589 [INFO] 📖 Book: rate=0.00008673 period=2 amount=2577.7227958 | lender=24 borrower=25
+2026-02-27 18:39:22,589 [INFO] 📖 Book: rate=0.00008673 period=2 amount=2577.7227958 | lender=24 borrower=25
+2026-02-27 18:39:23,422 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:39:23,422 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:39:23,975 [INFO] 📩 Received: [44213, [0.0001489013698630137, 2, 0, 1]]...
+2026-02-27 18:39:23,975 [INFO] 📩 Received: [44213, [0.0001489013698630137, 2, 0, 1]]...
+2026-02-27 18:39:23,975 [INFO] 📖 Book: rate=0.00014890 period=2 amount=1 | lender=24 borrower=24
+2026-02-27 18:39:23,975 [INFO] 📖 Book: rate=0.00014890 period=2 amount=1 | lender=24 borrower=24
+2026-02-27 18:39:23,976 [INFO] 📩 Received: [44213, [0.00019082, 2, 1, 200.139566]]...
+2026-02-27 18:39:23,976 [INFO] 📩 Received: [44213, [0.00019082, 2, 1, 200.139566]]...
+2026-02-27 18:39:23,976 [INFO] 📖 Book: rate=0.00019082 period=2 amount=200.139566 | lender=24 borrower=25
+2026-02-27 18:39:23,976 [INFO] 📖 Book: rate=0.00019082 period=2 amount=200.139566 | lender=24 borrower=25
+2026-02-27 18:39:24,726 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:39:24,726 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:39:24,727 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:39:24,727 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:39:24,727 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:39:24,727 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:39:24,727 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:39:24,727 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:39:24,727 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:39:24,727 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:39:24,728 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:39:24,728 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:39:24,728 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:39:24,728 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:39:25,553 [INFO] 📩 Received: [44213, [8.672602739726028e-05, 2, 4, 2077.7227958]]...
+2026-02-27 18:39:25,553 [INFO] 📩 Received: [44213, [8.672602739726028e-05, 2, 4, 2077.7227958]]...
+2026-02-27 18:39:25,553 [INFO] 📖 Book: rate=0.00008673 period=2 amount=2077.7227958 | lender=24 borrower=25
+2026-02-27 18:39:25,553 [INFO] 📖 Book: rate=0.00008673 period=2 amount=2077.7227958 | lender=24 borrower=25
+2026-02-27 18:39:25,764 [INFO] 📩 Received: [44213, [0.00013698630136986303, 2, 1, 555.40539763]]...
+2026-02-27 18:39:25,764 [INFO] 📩 Received: [44213, [0.00013698630136986303, 2, 1, 555.40539763]]...
+2026-02-27 18:39:25,764 [INFO] 📖 Book: rate=0.00013699 period=2 amount=555.40539763 | lender=24 borrower=25
+2026-02-27 18:39:25,764 [INFO] 📖 Book: rate=0.00013699 period=2 amount=555.40539763 | lender=24 borrower=25
+2026-02-27 18:39:26,050 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:39:26,050 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:39:26,311 [INFO] 📩 Received: [44213, [0.00019082, 2, 0, 1]]...
+2026-02-27 18:39:26,311 [INFO] 📩 Received: [44213, [0.00019082, 2, 0, 1]]...
+2026-02-27 18:39:26,312 [INFO] 📖 Book: rate=0.00019082 period=2 amount=1 | lender=24 borrower=24
+2026-02-27 18:39:26,312 [INFO] 📖 Book: rate=0.00019082 period=2 amount=1 | lender=24 borrower=24
+2026-02-27 18:39:26,312 [INFO] 📩 Received: [44213, [8.052424657534248e-05, 2, 4, 1800]]...
+2026-02-27 18:39:26,312 [INFO] 📩 Received: [44213, [8.052424657534248e-05, 2, 4, 1800]]...
+2026-02-27 18:39:26,312 [INFO] 📖 Book: rate=0.00008052 period=2 amount=1800 | lender=24 borrower=25
+2026-02-27 18:39:26,312 [INFO] 📖 Book: rate=0.00008052 period=2 amount=1800 | lender=24 borrower=25
+2026-02-27 18:39:27,160 [INFO] 📩 Received: [44213, [8.672602739726028e-05, 2, 5, 2577.7227958]]...
+2026-02-27 18:39:27,160 [INFO] 📩 Received: [44213, [8.672602739726028e-05, 2, 5, 2577.7227958]]...
+2026-02-27 18:39:27,160 [INFO] 📖 Book: rate=0.00008673 period=2 amount=2577.7227958 | lender=24 borrower=25
+2026-02-27 18:39:27,160 [INFO] 📖 Book: rate=0.00008673 period=2 amount=2577.7227958 | lender=24 borrower=25
+2026-02-27 18:39:27,160 [INFO] 📩 Received: [44213, [0.00013698630136986303, 2, 2, 1055.40539763]]...
+2026-02-27 18:39:27,160 [INFO] 📩 Received: [44213, [0.00013698630136986303, 2, 2, 1055.40539763]]...
+2026-02-27 18:39:27,160 [INFO] 📖 Book: rate=0.00013699 period=2 amount=1055.40539763 | lender=24 borrower=25
+2026-02-27 18:39:27,160 [INFO] 📖 Book: rate=0.00013699 period=2 amount=1055.40539763 | lender=24 borrower=25
+2026-02-27 18:39:27,365 [INFO] 📩 Received: [44213, [0.00013698630136986303, 2, 3, 1555.40539763]]...
+2026-02-27 18:39:27,365 [INFO] 📩 Received: [44213, [0.00013698630136986303, 2, 3, 1555.40539763]]...
+2026-02-27 18:39:27,365 [INFO] 📖 Book: rate=0.00013699 period=2 amount=1555.40539763 | lender=24 borrower=25
+2026-02-27 18:39:27,365 [INFO] 📖 Book: rate=0.00013699 period=2 amount=1555.40539763 | lender=24 borrower=25
+2026-02-27 18:39:27,367 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:39:27,367 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:39:27,369 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:39:27,369 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:39:27,369 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:39:27,369 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:39:27,369 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:39:27,369 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:39:27,369 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:39:27,369 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:39:27,369 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:39:27,369 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:39:27,369 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:39:27,369 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:39:28,601 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:39:28,601 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:39:29,900 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:39:29,900 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:39:29,901 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:39:29,901 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:39:29,902 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:39:29,902 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:39:29,902 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:39:29,902 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:39:29,902 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:39:29,902 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:39:29,902 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:39:29,902 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:39:29,902 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:39:29,902 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:39:31,226 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:39:31,226 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:39:32,524 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:39:32,524 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:39:32,526 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:39:32,526 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:39:32,526 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:39:32,526 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:39:32,526 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:39:32,526 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:39:32,526 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:39:32,526 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:39:32,526 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:39:32,526 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:39:32,526 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:39:32,526 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:39:33,564 [INFO] 📩 Received: [0, 'hb']...
+2026-02-27 18:39:33,564 [INFO] 📩 Received: [0, 'hb']...
+2026-02-27 18:39:33,565 [INFO] 📩 Received: [44213, 'hb']...
+2026-02-27 18:39:33,565 [INFO] 📩 Received: [44213, 'hb']...
+2026-02-27 18:39:33,834 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:39:33,834 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:39:35,084 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:39:35,084 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:39:35,086 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:39:35,086 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:39:35,086 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:39:35,086 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:39:35,086 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:39:35,086 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:39:35,086 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:39:35,086 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:39:35,086 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:39:35,086 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:39:35,086 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:39:35,086 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:39:35,387 [INFO] 📩 Received: [44213, [0.00018, 2, 0, 1]]...
+2026-02-27 18:39:35,387 [INFO] 📩 Received: [44213, [0.00018, 2, 0, 1]]...
+2026-02-27 18:39:35,387 [INFO] 📖 Book: rate=0.00018000 period=2 amount=1 | lender=24 borrower=24
+2026-02-27 18:39:35,387 [INFO] 📖 Book: rate=0.00018000 period=2 amount=1 | lender=24 borrower=24
+2026-02-27 18:39:35,387 [INFO] 📩 Received: [44213, [8.053e-05, 2, 1, 1131.98391739]]...
+2026-02-27 18:39:35,387 [INFO] 📩 Received: [44213, [8.053e-05, 2, 1, 1131.98391739]]...
+2026-02-27 18:39:35,387 [INFO] 📖 Book: rate=0.00008053 period=2 amount=1131.98391739 | lender=24 borrower=25
+2026-02-27 18:39:35,387 [INFO] 📖 Book: rate=0.00008053 period=2 amount=1131.98391739 | lender=24 borrower=25
+2026-02-27 18:39:36,308 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:39:36,308 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:39:37,720 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:39:37,720 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:39:37,722 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:39:37,722 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:39:37,722 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:39:37,722 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:39:37,722 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:39:37,722 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:39:37,722 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:39:37,722 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:39:37,722 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:39:37,722 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:39:37,722 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:39:37,722 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:39:38,947 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:39:38,947 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:39:39,012 [INFO] 📩 Received: [44213, [7.953424657534247e-05, 2, 1, 1846134.75253808]]...
+2026-02-27 18:39:39,012 [INFO] 📩 Received: [44213, [7.953424657534247e-05, 2, 1, 1846134.75253808]]...
+2026-02-27 18:39:39,013 [INFO] 📖 Book: rate=0.00007953 period=2 amount=1846134.75253808 | lender=24 borrower=25
+2026-02-27 18:39:39,013 [INFO] 📖 Book: rate=0.00007953 period=2 amount=1846134.75253808 | lender=24 borrower=25
+2026-02-27 18:39:40,255 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:39:40,255 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:39:40,256 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:39:40,256 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:39:40,256 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:39:40,256 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:39:40,256 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:39:40,256 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:39:40,257 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:39:40,257 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:39:40,257 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:39:40,257 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:39:40,257 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:39:40,257 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:39:40,599 [INFO] 📩 Received: [44213, [8.85890410958904e-05, 2, 0, 1]]...
+2026-02-27 18:39:40,599 [INFO] 📩 Received: [44213, [8.85890410958904e-05, 2, 0, 1]]...
+2026-02-27 18:39:40,599 [INFO] 📖 Book: rate=0.00008859 period=2 amount=1 | lender=24 borrower=24
+2026-02-27 18:39:40,599 [INFO] 📖 Book: rate=0.00008859 period=2 amount=1 | lender=24 borrower=24
+2026-02-27 18:39:40,599 [INFO] 📩 Received: [44213, [0.00018, 2, 2, 302]]...
+2026-02-27 18:39:40,599 [INFO] 📩 Received: [44213, [0.00018, 2, 2, 302]]...
+2026-02-27 18:39:40,600 [INFO] 📖 Book: rate=0.00018000 period=2 amount=302 | lender=24 borrower=25
+2026-02-27 18:39:40,600 [INFO] 📖 Book: rate=0.00018000 period=2 amount=302 | lender=24 borrower=25
+2026-02-27 18:39:41,568 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:39:41,568 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:39:41,825 [INFO] 📩 Received: [44213, [7.953424657534247e-05, 2, 1, 1836134.74253808]]...
+2026-02-27 18:39:41,825 [INFO] 📩 Received: [44213, [7.953424657534247e-05, 2, 1, 1836134.74253808]]...
+2026-02-27 18:39:41,825 [INFO] 📖 Book: rate=0.00007953 period=2 amount=1836134.74253808 | lender=24 borrower=25
+2026-02-27 18:39:41,825 [INFO] 📖 Book: rate=0.00007953 period=2 amount=1836134.74253808 | lender=24 borrower=25
+2026-02-27 18:39:42,030 [INFO] 📩 Received: [44213, [0.00018, 2, 0, 1]]...
+2026-02-27 18:39:42,030 [INFO] 📩 Received: [44213, [0.00018, 2, 0, 1]]...
+2026-02-27 18:39:42,030 [INFO] 📖 Book: rate=0.00018000 period=2 amount=1 | lender=24 borrower=24
+2026-02-27 18:39:42,030 [INFO] 📖 Book: rate=0.00018000 period=2 amount=1 | lender=24 borrower=24
+2026-02-27 18:39:42,030 [INFO] 📩 Received: [44213, [8.672602739726026e-05, 2, 1, 500]]...
+2026-02-27 18:39:42,030 [INFO] 📩 Received: [44213, [8.672602739726026e-05, 2, 1, 500]]...
+2026-02-27 18:39:42,030 [INFO] 📖 Book: rate=0.00008673 period=2 amount=500 | lender=24 borrower=25
+2026-02-27 18:39:42,030 [INFO] 📖 Book: rate=0.00008673 period=2 amount=500 | lender=24 borrower=25
+2026-02-27 18:39:42,878 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:39:42,878 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:39:42,880 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:39:42,880 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:39:42,880 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:39:42,880 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:39:42,880 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:39:42,880 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:39:42,880 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:39:42,880 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:39:42,880 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:39:42,880 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:39:42,881 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:39:42,881 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:39:44,131 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:39:44,131 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:39:45,528 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:39:45,528 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:39:45,529 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:39:45,529 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:39:45,529 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:39:45,529 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:39:45,529 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:39:45,529 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:39:45,529 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:39:45,529 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:39:45,530 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:39:45,530 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:39:45,530 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:39:45,530 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:39:46,769 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:39:46,769 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:39:48,160 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:39:48,160 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:39:48,161 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:39:48,161 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:39:48,162 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:39:48,162 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:39:48,162 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:39:48,162 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:39:48,162 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:39:48,162 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:39:48,162 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:39:48,162 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:39:48,162 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:39:48,162 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:39:48,565 [INFO] 📩 Received: [0, 'hb']...
+2026-02-27 18:39:48,565 [INFO] 📩 Received: [0, 'hb']...
+2026-02-27 18:39:48,566 [INFO] 📩 Received: [44213, 'hb']...
+2026-02-27 18:39:48,566 [INFO] 📩 Received: [44213, 'hb']...
+2026-02-27 18:39:49,231 [INFO] 📩 Received: [44213, [0.00012252, 2, 0, 1]]...
+2026-02-27 18:39:49,231 [INFO] 📩 Received: [44213, [0.00012252, 2, 0, 1]]...
+2026-02-27 18:39:49,232 [INFO] 📖 Book: rate=0.00012252 period=2 amount=1 | lender=24 borrower=24
+2026-02-27 18:39:49,232 [INFO] 📖 Book: rate=0.00012252 period=2 amount=1 | lender=24 borrower=24
+2026-02-27 18:39:49,232 [INFO] 📩 Received: [44213, [0.00018, 2, 2, 302]]...
+2026-02-27 18:39:49,232 [INFO] 📩 Received: [44213, [0.00018, 2, 2, 302]]...
+2026-02-27 18:39:49,232 [INFO] 📖 Book: rate=0.00018000 period=2 amount=302 | lender=24 borrower=25
+2026-02-27 18:39:49,232 [INFO] 📖 Book: rate=0.00018000 period=2 amount=302 | lender=24 borrower=25
+2026-02-27 18:39:49,395 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:39:49,395 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:39:49,637 [INFO] 📩 Received: [44213, [0.00012277, 2, 0, 1]]...
+2026-02-27 18:39:49,637 [INFO] 📩 Received: [44213, [0.00012277, 2, 0, 1]]...
+2026-02-27 18:39:49,637 [INFO] 📖 Book: rate=0.00012277 period=2 amount=1 | lender=24 borrower=24
+2026-02-27 18:39:49,637 [INFO] 📖 Book: rate=0.00012277 period=2 amount=1 | lender=24 borrower=24
+2026-02-27 18:39:49,637 [INFO] 📩 Received: [44213, [0.00019082, 2, 1, 200.139566]]...
+2026-02-27 18:39:49,637 [INFO] 📩 Received: [44213, [0.00019082, 2, 1, 200.139566]]...
+2026-02-27 18:39:49,637 [INFO] 📖 Book: rate=0.00019082 period=2 amount=200.139566 | lender=24 borrower=25
+2026-02-27 18:39:49,637 [INFO] 📖 Book: rate=0.00019082 period=2 amount=200.139566 | lender=24 borrower=25
+2026-02-27 18:39:50,793 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:39:50,793 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:39:50,795 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:39:50,795 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:39:50,795 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:39:50,795 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:39:50,795 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:39:50,795 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:39:50,795 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:39:50,795 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:39:50,795 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:39:50,795 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:39:50,795 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:39:50,795 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:39:52,029 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:39:52,029 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:39:53,428 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:39:53,428 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:39:53,429 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:39:53,429 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:39:53,429 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:39:53,429 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:39:53,430 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:39:53,430 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:39:53,430 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:39:53,430 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:39:53,430 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:39:53,430 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:39:53,430 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:39:53,430 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:39:54,142 [INFO] 📩 Received: [44213, [0.00019082, 2, 0, 1]]...
+2026-02-27 18:39:54,142 [INFO] 📩 Received: [44213, [0.00019082, 2, 0, 1]]...
+2026-02-27 18:39:54,142 [INFO] 📖 Book: rate=0.00019082 period=2 amount=1 | lender=24 borrower=24
+2026-02-27 18:39:54,142 [INFO] 📖 Book: rate=0.00019082 period=2 amount=1 | lender=24 borrower=24
+2026-02-27 18:39:54,142 [INFO] 📩 Received: [44213, [0.0001489013698630137, 2, 1, 511]]...
+2026-02-27 18:39:54,142 [INFO] 📩 Received: [44213, [0.0001489013698630137, 2, 1, 511]]...
+2026-02-27 18:39:54,142 [INFO] 📖 Book: rate=0.00014890 period=2 amount=511 | lender=24 borrower=25
+2026-02-27 18:39:54,142 [INFO] 📖 Book: rate=0.00014890 period=2 amount=511 | lender=24 borrower=25
+2026-02-27 18:39:54,773 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:39:54,773 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:39:56,062 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:39:56,062 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:39:56,064 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:39:56,064 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:39:56,064 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:39:56,064 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:39:56,064 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:39:56,064 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:39:56,064 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:39:56,064 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:39:56,064 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:39:56,064 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:39:56,064 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:39:56,064 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:39:57,426 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:39:57,426 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:39:58,730 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:39:58,730 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:39:58,732 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:39:58,732 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:39:58,732 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:39:58,732 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:39:58,732 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:39:58,732 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:39:58,732 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:39:58,732 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:39:58,732 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:39:58,732 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:39:58,732 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:39:58,732 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:40:00,068 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:40:00,068 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:40:00,351 [INFO] 📩 Received: [44213, [0.00010718, 2, 0, 1]]...
+2026-02-27 18:40:00,351 [INFO] 📩 Received: [44213, [0.00010718, 2, 0, 1]]...
+2026-02-27 18:40:00,351 [INFO] 📖 Book: rate=0.00010718 period=2 amount=1 | lender=24 borrower=24
+2026-02-27 18:40:00,351 [INFO] 📖 Book: rate=0.00010718 period=2 amount=1 | lender=24 borrower=24
+2026-02-27 18:40:00,351 [INFO] 📩 Received: [44213, [8.858e-05, 2, 1, 255]]...
+2026-02-27 18:40:00,351 [INFO] 📩 Received: [44213, [8.858e-05, 2, 1, 255]]...
+2026-02-27 18:40:00,351 [INFO] 📖 Book: rate=0.00008858 period=2 amount=255 | lender=24 borrower=24
+2026-02-27 18:40:00,351 [INFO] 📖 Book: rate=0.00008858 period=2 amount=255 | lender=24 borrower=24
+2026-02-27 18:40:00,351 [INFO] 📩 Received: [44213, [9.743e-05, 2, 1, 331]]...
+2026-02-27 18:40:00,351 [INFO] 📩 Received: [44213, [9.743e-05, 2, 1, 331]]...
+2026-02-27 18:40:00,351 [INFO] 📖 Book: rate=0.00009743 period=2 amount=331 | lender=24 borrower=24
+2026-02-27 18:40:00,351 [INFO] 📖 Book: rate=0.00009743 period=2 amount=331 | lender=24 borrower=24
+2026-02-27 18:40:00,351 [INFO] 📩 Received: [44213, [0.00019082, 2, 1, 200.139566]]...
+2026-02-27 18:40:00,351 [INFO] 📩 Received: [44213, [0.00019082, 2, 1, 200.139566]]...
+2026-02-27 18:40:00,351 [INFO] 📖 Book: rate=0.00019082 period=2 amount=200.139566 | lender=24 borrower=25
+2026-02-27 18:40:00,351 [INFO] 📖 Book: rate=0.00019082 period=2 amount=200.139566 | lender=24 borrower=25
+2026-02-27 18:40:01,388 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:40:01,388 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:40:01,389 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:40:01,389 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:40:01,389 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:40:01,389 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:40:01,389 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:40:01,389 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:40:01,389 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:40:01,389 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:40:01,389 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:40:01,389 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:40:01,390 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:40:01,390 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:40:02,050 [INFO] 📩 Received: [44213, [8.053e-05, 2, 0, 1]]...
+2026-02-27 18:40:02,050 [INFO] 📩 Received: [44213, [8.053e-05, 2, 0, 1]]...
+2026-02-27 18:40:02,050 [INFO] 📖 Book: rate=0.00008053 period=2 amount=1 | lender=24 borrower=24
+2026-02-27 18:40:02,050 [INFO] 📖 Book: rate=0.00008053 period=2 amount=1 | lender=24 borrower=24
+2026-02-27 18:40:02,050 [INFO] 📩 Received: [44213, [0.00019778, 2, 2, 1428.324]]...
+2026-02-27 18:40:02,050 [INFO] 📩 Received: [44213, [0.00019778, 2, 2, 1428.324]]...
+2026-02-27 18:40:02,050 [INFO] 📖 Book: rate=0.00019778 period=2 amount=1428.324 | lender=24 borrower=25
+2026-02-27 18:40:02,050 [INFO] 📖 Book: rate=0.00019778 period=2 amount=1428.324 | lender=24 borrower=25
+2026-02-27 18:40:02,450 [INFO] 📩 Received: [44213, [0.00019778, 2, 0, 1]]...
+2026-02-27 18:40:02,450 [INFO] 📩 Received: [44213, [0.00019778, 2, 0, 1]]...
+2026-02-27 18:40:02,450 [INFO] 📖 Book: rate=0.00019778 period=2 amount=1 | lender=24 borrower=24
+2026-02-27 18:40:02,450 [INFO] 📖 Book: rate=0.00019778 period=2 amount=1 | lender=24 borrower=24
+2026-02-27 18:40:02,450 [INFO] 📩 Received: [44213, [8.748e-05, 2, 1, 1680]]...
+2026-02-27 18:40:02,450 [INFO] 📩 Received: [44213, [8.748e-05, 2, 1, 1680]]...
+2026-02-27 18:40:02,450 [INFO] 📖 Book: rate=0.00008748 period=2 amount=1680 | lender=24 borrower=25
+2026-02-27 18:40:02,450 [INFO] 📖 Book: rate=0.00008748 period=2 amount=1680 | lender=24 borrower=25
+2026-02-27 18:40:02,745 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:40:02,745 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:40:03,224 [INFO] 📩 Received: [44213, [0.00019082, 2, 0, 1]]...
+2026-02-27 18:40:03,224 [INFO] 📩 Received: [44213, [0.00019082, 2, 0, 1]]...
+2026-02-27 18:40:03,224 [INFO] 📖 Book: rate=0.00019082 period=2 amount=1 | lender=24 borrower=24
+2026-02-27 18:40:03,224 [INFO] 📖 Book: rate=0.00019082 period=2 amount=1 | lender=24 borrower=24
+2026-02-27 18:40:03,224 [INFO] 📩 Received: [44213, [9.622e-05, 2, 1, 412]]...
+2026-02-27 18:40:03,224 [INFO] 📩 Received: [44213, [9.622e-05, 2, 1, 412]]...
+2026-02-27 18:40:03,224 [INFO] 📖 Book: rate=0.00009622 period=2 amount=412 | lender=24 borrower=25
+2026-02-27 18:40:03,224 [INFO] 📖 Book: rate=0.00009622 period=2 amount=412 | lender=24 borrower=25
+2026-02-27 18:40:03,552 [INFO] 📩 Received: [44213, [0.00018, 2, 0, 1]]...
+2026-02-27 18:40:03,552 [INFO] 📩 Received: [44213, [0.00018, 2, 0, 1]]...
+2026-02-27 18:40:03,552 [INFO] 📖 Book: rate=0.00018000 period=2 amount=1 | lender=24 borrower=24
+2026-02-27 18:40:03,552 [INFO] 📖 Book: rate=0.00018000 period=2 amount=1 | lender=24 borrower=24
+2026-02-27 18:40:03,552 [INFO] 📩 Received: [44213, [7.953e-05, 2, 1, 217]]...
+2026-02-27 18:40:03,552 [INFO] 📩 Received: [44213, [7.953e-05, 2, 1, 217]]...
+2026-02-27 18:40:03,552 [INFO] 📖 Book: rate=0.00007953 period=2 amount=217 | lender=24 borrower=25
+2026-02-27 18:40:03,552 [INFO] 📖 Book: rate=0.00007953 period=2 amount=217 | lender=24 borrower=25
+2026-02-27 18:40:03,564 [INFO] 📩 Received: [0, 'hb']...
+2026-02-27 18:40:03,564 [INFO] 📩 Received: [0, 'hb']...
+2026-02-27 18:40:03,564 [INFO] 📩 Received: [44213, 'hb']...
+2026-02-27 18:40:03,564 [INFO] 📩 Received: [44213, 'hb']...
+2026-02-27 18:40:03,859 [INFO] 📩 Received: [44213, [7.953e-05, 2, 0, 1]]...
+2026-02-27 18:40:03,859 [INFO] 📩 Received: [44213, [7.953e-05, 2, 0, 1]]...
+2026-02-27 18:40:03,859 [INFO] 📖 Book: rate=0.00007953 period=2 amount=1 | lender=24 borrower=24
+2026-02-27 18:40:03,859 [INFO] 📖 Book: rate=0.00007953 period=2 amount=1 | lender=24 borrower=24
+2026-02-27 18:40:03,859 [INFO] 📩 Received: [44213, [0.00018, 2, 2, 302]]...
+2026-02-27 18:40:03,859 [INFO] 📩 Received: [44213, [0.00018, 2, 2, 302]]...
+2026-02-27 18:40:03,859 [INFO] 📖 Book: rate=0.00018000 period=2 amount=302 | lender=24 borrower=25
+2026-02-27 18:40:03,859 [INFO] 📖 Book: rate=0.00018000 period=2 amount=302 | lender=24 borrower=25
+2026-02-27 18:40:04,022 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:40:04,022 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:40:04,023 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:40:04,023 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:40:04,023 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:40:04,023 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:40:04,023 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:40:04,023 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:40:04,023 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:40:04,023 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:40:04,024 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:40:04,024 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:40:04,024 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:40:04,024 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:40:04,167 [INFO] 📩 Received: [44213, [0.00018, 2, 0, 1]]...
+2026-02-27 18:40:04,167 [INFO] 📩 Received: [44213, [0.00018, 2, 0, 1]]...
+2026-02-27 18:40:04,167 [INFO] 📖 Book: rate=0.00018000 period=2 amount=1 | lender=24 borrower=24
+2026-02-27 18:40:04,167 [INFO] 📖 Book: rate=0.00018000 period=2 amount=1 | lender=24 borrower=24
+2026-02-27 18:40:04,167 [INFO] 📩 Received: [44213, [7.953e-05, 2, 1, 1131.98391739]]...
+2026-02-27 18:40:04,167 [INFO] 📩 Received: [44213, [7.953e-05, 2, 1, 1131.98391739]]...
+2026-02-27 18:40:04,167 [INFO] 📖 Book: rate=0.00007953 period=2 amount=1131.98391739 | lender=24 borrower=25
+2026-02-27 18:40:04,167 [INFO] 📖 Book: rate=0.00007953 period=2 amount=1131.98391739 | lender=24 borrower=25
+2026-02-27 18:40:04,459 [INFO] 📩 Received: [44213, [7.953e-05, 2, 0, 1]]...
+2026-02-27 18:40:04,459 [INFO] 📩 Received: [44213, [7.953e-05, 2, 0, 1]]...
+2026-02-27 18:40:04,459 [INFO] 📖 Book: rate=0.00007953 period=2 amount=1 | lender=24 borrower=24
+2026-02-27 18:40:04,459 [INFO] 📖 Book: rate=0.00007953 period=2 amount=1 | lender=24 borrower=24
+2026-02-27 18:40:04,459 [INFO] 📩 Received: [44213, [0.00018, 2, 2, 302]]...
+2026-02-27 18:40:04,459 [INFO] 📩 Received: [44213, [0.00018, 2, 2, 302]]...
+2026-02-27 18:40:04,459 [INFO] 📖 Book: rate=0.00018000 period=2 amount=302 | lender=24 borrower=25
+2026-02-27 18:40:04,459 [INFO] 📖 Book: rate=0.00018000 period=2 amount=302 | lender=24 borrower=25
+2026-02-27 18:40:05,151 [INFO] 📩 Received: [44213, [0.00018, 2, 0, 1]]...
+2026-02-27 18:40:05,151 [INFO] 📩 Received: [44213, [0.00018, 2, 0, 1]]...
+2026-02-27 18:40:05,151 [INFO] 📖 Book: rate=0.00018000 period=2 amount=1 | lender=24 borrower=24
+2026-02-27 18:40:05,151 [INFO] 📖 Book: rate=0.00018000 period=2 amount=1 | lender=24 borrower=24
+2026-02-27 18:40:05,151 [INFO] 📩 Received: [44213, [0.000137, 2, 1, 18624.32]]...
+2026-02-27 18:40:05,151 [INFO] 📩 Received: [44213, [0.000137, 2, 1, 18624.32]]...
+2026-02-27 18:40:05,151 [INFO] 📖 Book: rate=0.00013700 period=2 amount=18624.32 | lender=24 borrower=25
+2026-02-27 18:40:05,151 [INFO] 📖 Book: rate=0.00013700 period=2 amount=18624.32 | lender=24 borrower=25
+2026-02-27 18:40:05,315 [INFO] 📩 Received: [44213, [0.000137, 2, 2, 37248.64]]...
+2026-02-27 18:40:05,315 [INFO] 📩 Received: [44213, [0.000137, 2, 2, 37248.64]]...
+2026-02-27 18:40:05,316 [INFO] 📖 Book: rate=0.00013700 period=2 amount=37248.64 | lender=24 borrower=25
+2026-02-27 18:40:05,316 [INFO] 📖 Book: rate=0.00013700 period=2 amount=37248.64 | lender=24 borrower=25
+2026-02-27 18:40:05,385 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:40:05,385 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:40:06,240 [INFO] 📩 Received: [44213, [8.672602739726028e-05, 2, 4, 2077.7227958]]...
+2026-02-27 18:40:06,240 [INFO] 📩 Received: [44213, [8.672602739726028e-05, 2, 4, 2077.7227958]]...
+2026-02-27 18:40:06,240 [INFO] 📖 Book: rate=0.00008673 period=2 amount=2077.7227958 | lender=24 borrower=25
+2026-02-27 18:40:06,240 [INFO] 📖 Book: rate=0.00008673 period=2 amount=2077.7227958 | lender=24 borrower=25
+2026-02-27 18:40:06,643 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:40:06,643 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:40:06,645 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:40:06,645 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:40:06,645 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:40:06,645 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:40:06,645 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:40:06,645 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:40:06,645 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:40:06,645 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:40:06,645 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:40:06,645 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:40:06,645 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:40:06,645 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:40:07,657 [INFO] 📩 Received: [44213, [8.672602739726028e-05, 2, 5, 2577.7227958]]...
+2026-02-27 18:40:07,657 [INFO] 📩 Received: [44213, [8.672602739726028e-05, 2, 5, 2577.7227958]]...
+2026-02-27 18:40:07,657 [INFO] 📖 Book: rate=0.00008673 period=2 amount=2577.7227958 | lender=24 borrower=25
+2026-02-27 18:40:07,657 [INFO] 📖 Book: rate=0.00008673 period=2 amount=2577.7227958 | lender=24 borrower=25
+2026-02-27 18:40:07,869 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:40:07,869 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:40:09,284 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:40:09,284 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:40:09,285 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:40:09,285 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:40:09,286 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:40:09,286 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:40:09,286 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:40:09,286 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:40:09,286 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:40:09,286 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:40:09,286 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:40:09,286 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:40:09,286 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:40:09,286 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:40:10,508 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:40:10,508 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:40:11,756 [INFO] 📩 Received: [44213, [0.000137, 2, 1, 18624.32]]...
+2026-02-27 18:40:11,756 [INFO] 📩 Received: [44213, [0.000137, 2, 1, 18624.32]]...
+2026-02-27 18:40:11,756 [INFO] 📖 Book: rate=0.00013700 period=2 amount=18624.32 | lender=24 borrower=25
+2026-02-27 18:40:11,756 [INFO] 📖 Book: rate=0.00013700 period=2 amount=18624.32 | lender=24 borrower=25
+2026-02-27 18:40:11,817 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:40:11,817 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:40:11,819 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:40:11,819 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:40:11,819 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:40:11,819 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:40:11,819 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:40:11,819 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:40:11,819 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:40:11,819 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:40:11,819 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:40:11,819 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:40:11,819 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:40:11,819 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:40:12,261 [INFO] 📩 Received: [44213, [0.000137, 2, 0, 1]]...
+2026-02-27 18:40:12,261 [INFO] 📩 Received: [44213, [0.000137, 2, 0, 1]]...
+2026-02-27 18:40:12,261 [INFO] 📖 Book: rate=0.00013700 period=2 amount=1 | lender=24 borrower=24
+2026-02-27 18:40:12,261 [INFO] 📖 Book: rate=0.00013700 period=2 amount=1 | lender=24 borrower=24
+2026-02-27 18:40:12,261 [INFO] 📩 Received: [44213, [0.00018, 2, 2, 302]]...
+2026-02-27 18:40:12,261 [INFO] 📩 Received: [44213, [0.00018, 2, 2, 302]]...
+2026-02-27 18:40:12,261 [INFO] 📖 Book: rate=0.00018000 period=2 amount=302 | lender=24 borrower=25
+2026-02-27 18:40:12,261 [INFO] 📖 Book: rate=0.00018000 period=2 amount=302 | lender=24 borrower=25
+2026-02-27 18:40:12,425 [INFO] 📩 Received: [44213, [0.00018, 2, 0, 1]]...
+2026-02-27 18:40:12,425 [INFO] 📩 Received: [44213, [0.00018, 2, 0, 1]]...
+2026-02-27 18:40:12,425 [INFO] 📖 Book: rate=0.00018000 period=2 amount=1 | lender=24 borrower=24
+2026-02-27 18:40:12,425 [INFO] 📖 Book: rate=0.00018000 period=2 amount=1 | lender=24 borrower=24
+2026-02-27 18:40:12,425 [INFO] 📩 Received: [44213, [0.00011208, 2, 1, 1321]]...
+2026-02-27 18:40:12,425 [INFO] 📩 Received: [44213, [0.00011208, 2, 1, 1321]]...
+2026-02-27 18:40:12,425 [INFO] 📖 Book: rate=0.00011208 period=2 amount=1321 | lender=24 borrower=25
+2026-02-27 18:40:12,425 [INFO] 📖 Book: rate=0.00011208 period=2 amount=1321 | lender=24 borrower=25
+2026-02-27 18:40:13,042 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:40:13,042 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:40:13,167 [INFO] 📩 Received: [44213, [0.00017808, 2, 0, 1]]...
+2026-02-27 18:40:13,167 [INFO] 📩 Received: [44213, [0.00017808, 2, 0, 1]]...
+2026-02-27 18:40:13,167 [INFO] 📖 Book: rate=0.00017808 period=2 amount=1 | lender=24 borrower=24
+2026-02-27 18:40:13,167 [INFO] 📖 Book: rate=0.00017808 period=2 amount=1 | lender=24 borrower=24
+2026-02-27 18:40:13,167 [INFO] 📩 Received: [44213, [0.00011231, 2, 1, 789]]...
+2026-02-27 18:40:13,167 [INFO] 📩 Received: [44213, [0.00011231, 2, 1, 789]]...
+2026-02-27 18:40:13,167 [INFO] 📖 Book: rate=0.00011231 period=2 amount=789 | lender=24 borrower=25
+2026-02-27 18:40:13,167 [INFO] 📖 Book: rate=0.00011231 period=2 amount=789 | lender=24 borrower=25
+2026-02-27 18:40:14,351 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:40:14,351 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:40:14,352 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:40:14,352 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:40:14,352 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:40:14,352 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:40:14,352 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:40:14,352 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:40:14,352 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:40:14,352 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:40:14,352 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:40:14,352 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:40:14,353 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:40:14,353 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:40:15,581 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:40:15,581 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:40:16,891 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:40:16,891 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:40:16,892 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:40:16,892 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:40:16,893 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:40:16,893 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:40:16,893 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:40:16,893 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:40:16,893 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:40:16,893 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:40:16,893 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:40:16,893 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:40:16,893 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:40:16,893 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:40:18,126 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:40:18,126 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:40:18,567 [INFO] 📩 Received: [0, 'hb']...
+2026-02-27 18:40:18,567 [INFO] 📩 Received: [0, 'hb']...
+2026-02-27 18:40:18,567 [INFO] 📩 Received: [44213, 'hb']...
+2026-02-27 18:40:18,567 [INFO] 📩 Received: [44213, 'hb']...
+2026-02-27 18:40:19,425 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:40:19,425 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:40:19,427 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:40:19,427 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:40:19,427 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:40:19,427 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:40:19,427 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:40:19,427 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:40:19,427 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:40:19,427 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:40:19,427 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:40:19,427 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:40:19,427 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:40:19,427 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:40:20,641 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:40:20,641 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:40:21,985 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:40:21,985 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:40:21,987 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:40:21,987 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:40:21,987 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:40:21,987 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:40:21,987 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:40:21,987 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:40:21,987 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:40:21,987 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:40:21,987 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:40:21,987 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:40:21,987 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:40:21,987 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:40:23,216 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:40:23,216 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:40:24,517 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:40:24,517 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:40:24,518 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:40:24,518 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:40:24,519 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:40:24,519 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:40:24,519 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:40:24,519 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:40:24,519 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:40:24,519 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:40:24,519 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:40:24,519 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:40:24,519 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:40:24,519 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:40:25,742 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:40:25,742 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:40:27,050 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:40:27,050 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:40:27,052 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:40:27,052 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:40:27,052 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:40:27,052 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:40:27,052 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:40:27,052 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:40:27,052 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:40:27,052 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:40:27,052 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:40:27,052 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:40:27,052 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:40:27,052 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:40:27,397 [INFO] 📩 Received: [44213, [8.052424657534248e-05, 2, 5, 2300]]...
+2026-02-27 18:40:27,397 [INFO] 📩 Received: [44213, [8.052424657534248e-05, 2, 5, 2300]]...
+2026-02-27 18:40:27,397 [INFO] 📖 Book: rate=0.00008052 period=2 amount=2300 | lender=24 borrower=25
+2026-02-27 18:40:27,397 [INFO] 📖 Book: rate=0.00008052 period=2 amount=2300 | lender=24 borrower=25
+2026-02-27 18:40:27,541 [INFO] 📩 Received: [44213, [8.052424657534248e-05, 2, 9, 4186.82510258]]...
+2026-02-27 18:40:27,541 [INFO] 📩 Received: [44213, [8.052424657534248e-05, 2, 9, 4186.82510258]]...
+2026-02-27 18:40:27,541 [INFO] 📖 Book: rate=0.00008052 period=2 amount=4186.82510258 | lender=24 borrower=25
+2026-02-27 18:40:27,541 [INFO] 📖 Book: rate=0.00008052 period=2 amount=4186.82510258 | lender=24 borrower=25
+2026-02-27 18:40:28,285 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:40:28,285 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:40:29,683 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:40:29,683 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:40:29,684 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:40:29,684 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:40:29,685 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:40:29,685 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:40:29,685 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:40:29,685 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:40:29,685 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:40:29,685 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:40:29,685 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:40:29,685 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:40:29,685 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:40:29,685 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:40:29,794 [INFO] 📩 Received: [44213, [8.152424657534247e-05, 2, 31, 41460.67421916]]...
+2026-02-27 18:40:29,794 [INFO] 📩 Received: [44213, [8.152424657534247e-05, 2, 31, 41460.67421916]]...
+2026-02-27 18:40:29,795 [INFO] 📖 Book: rate=0.00008152 period=2 amount=41460.67421916 | lender=24 borrower=25
+2026-02-27 18:40:29,795 [INFO] 📖 Book: rate=0.00008152 period=2 amount=41460.67421916 | lender=24 borrower=25
+2026-02-27 18:40:30,316 [INFO] 📩 Received: [44213, [8.152424657534247e-05, 2, 0, 1]]...
+2026-02-27 18:40:30,316 [INFO] 📩 Received: [44213, [8.152424657534247e-05, 2, 0, 1]]...
+2026-02-27 18:40:30,316 [INFO] 📖 Book: rate=0.00008152 period=2 amount=1 | lender=24 borrower=24
+2026-02-27 18:40:30,316 [INFO] 📖 Book: rate=0.00008152 period=2 amount=1 | lender=24 borrower=24
+2026-02-27 18:40:30,316 [INFO] 📩 Received: [44213, [8.052424657534248e-05, 2, 3, 1386.82510258]]...
+2026-02-27 18:40:30,316 [INFO] 📩 Received: [44213, [8.052424657534248e-05, 2, 3, 1386.82510258]]...
+2026-02-27 18:40:30,316 [INFO] 📖 Book: rate=0.00008052 period=2 amount=1386.82510258 | lender=24 borrower=24
+2026-02-27 18:40:30,316 [INFO] 📖 Book: rate=0.00008052 period=2 amount=1386.82510258 | lender=24 borrower=24
+2026-02-27 18:40:30,316 [INFO] 📩 Received: [44213, [0.00017808, 2, 1, 5000]]...
+2026-02-27 18:40:30,316 [INFO] 📩 Received: [44213, [0.00017808, 2, 1, 5000]]...
+2026-02-27 18:40:30,316 [INFO] 📖 Book: rate=0.00017808 period=2 amount=5000 | lender=24 borrower=25
+2026-02-27 18:40:30,316 [INFO] 📖 Book: rate=0.00017808 period=2 amount=5000 | lender=24 borrower=25
+2026-02-27 18:40:30,521 [INFO] 📩 Received: [44213, [8.052424657534248e-05, 2, 0, 1]]...
+2026-02-27 18:40:30,521 [INFO] 📩 Received: [44213, [8.052424657534248e-05, 2, 0, 1]]...
+2026-02-27 18:40:30,521 [INFO] 📖 Book: rate=0.00008052 period=2 amount=1 | lender=24 borrower=24
+2026-02-27 18:40:30,521 [INFO] 📖 Book: rate=0.00008052 period=2 amount=1 | lender=24 borrower=24
+2026-02-27 18:40:30,521 [INFO] 📩 Received: [44213, [0.00018, 2, 2, 302]]...
+2026-02-27 18:40:30,521 [INFO] 📩 Received: [44213, [0.00018, 2, 2, 302]]...
+2026-02-27 18:40:30,521 [INFO] 📖 Book: rate=0.00018000 period=2 amount=302 | lender=24 borrower=25
+2026-02-27 18:40:30,521 [INFO] 📖 Book: rate=0.00018000 period=2 amount=302 | lender=24 borrower=25
+2026-02-27 18:40:31,025 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:40:31,025 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:40:31,423 [INFO] 📩 Received: [44213, [0.00018, 2, 0, 1]]...
+2026-02-27 18:40:31,423 [INFO] 📩 Received: [44213, [0.00018, 2, 0, 1]]...
+2026-02-27 18:40:31,423 [INFO] 📖 Book: rate=0.00018000 period=2 amount=1 | lender=24 borrower=24
+2026-02-27 18:40:31,423 [INFO] 📖 Book: rate=0.00018000 period=2 amount=1 | lender=24 borrower=24
+2026-02-27 18:40:31,423 [INFO] 📩 Received: [44213, [0.000109, 2, 1, 3335.21318919]]...
+2026-02-27 18:40:31,423 [INFO] 📩 Received: [44213, [0.000109, 2, 1, 3335.21318919]]...
+2026-02-27 18:40:31,423 [INFO] 📖 Book: rate=0.00010900 period=2 amount=3335.21318919 | lender=24 borrower=25
+2026-02-27 18:40:31,423 [INFO] 📖 Book: rate=0.00010900 period=2 amount=3335.21318919 | lender=24 borrower=25
+2026-02-27 18:40:32,214 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:40:32,214 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:40:32,215 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:40:32,215 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:40:32,215 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:40:32,215 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:40:32,216 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:40:32,216 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:40:32,216 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:40:32,216 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:40:32,216 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:40:32,216 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:40:32,216 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:40:32,216 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:40:33,539 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:40:33,539 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:40:33,567 [INFO] 📩 Received: [0, 'hb']...
+2026-02-27 18:40:33,567 [INFO] 📩 Received: [0, 'hb']...
+2026-02-27 18:40:33,567 [INFO] 📩 Received: [44213, 'hb']...
+2026-02-27 18:40:33,567 [INFO] 📩 Received: [44213, 'hb']...
+2026-02-27 18:40:34,765 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:40:34,765 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:40:34,766 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:40:34,766 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:40:34,767 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:40:34,767 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:40:34,767 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:40:34,767 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:40:34,767 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:40:34,767 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:40:34,767 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:40:34,767 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:40:34,767 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:40:34,767 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:40:35,991 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:40:35,991 [INFO] 🔄 Force sync DEBUG: funding USD w[4]=132.08584206
+2026-02-27 18:40:36,342 [INFO] 📩 Received: [44213, [0.00017808, 2, 0, 1]]...
+2026-02-27 18:40:36,342 [INFO] 📩 Received: [44213, [0.00017808, 2, 0, 1]]...
+2026-02-27 18:40:36,342 [INFO] 📖 Book: rate=0.00017808 period=2 amount=1 | lender=24 borrower=24
+2026-02-27 18:40:36,342 [INFO] 📖 Book: rate=0.00017808 period=2 amount=1 | lender=24 borrower=24
+2026-02-27 18:40:36,342 [INFO] 📩 Received: [44213, [0.0001377314, 2, 1, 3335.21318914]]...
+2026-02-27 18:40:36,342 [INFO] 📩 Received: [44213, [0.0001377314, 2, 1, 3335.21318914]]...
+2026-02-27 18:40:36,342 [INFO] 📖 Book: rate=0.00013773 period=2 amount=3335.21318914 | lender=24 borrower=25
+2026-02-27 18:40:36,342 [INFO] 📖 Book: rate=0.00013773 period=2 amount=3335.21318914 | lender=24 borrower=25
+2026-02-27 18:40:37,313 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:40:37,313 [INFO] 🔄 Force sync: wallet=132.08584206, offers=0, credits=2
+2026-02-27 18:40:37,314 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:40:37,314 [INFO] ✅ 數據充足，開始計算策略！vol=50, gap=30
+2026-02-27 18:40:37,315 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:40:37,315 [INFO] 🔍 vol_z=0.00, gap_z=0.00, new_regime=STABLE, current=STABLE
+2026-02-27 18:40:37,315 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:40:37,315 [INFO] 💰 available=132.08584206, active_loans=2409.56, equity=2541.64584206
+2026-02-27 18:40:37,315 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:40:37,315 [INFO] 📊 utility=0.00011130, min_utility=2e-05
+2026-02-27 18:40:37,315 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:40:37,315 [INFO] 📊 target=5.003549956999905, lend=0.00354995699990468, MIN=50.0, active_offers=0
+2026-02-27 18:40:37,315 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False
+2026-02-27 18:40:37,315 [INFO] ⚠️ 金額不足或已有掛單，跳過: lend=0.00354995699990468, has_offers=False

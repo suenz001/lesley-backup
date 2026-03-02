@@ -1,0 +1,328 @@
+import ccxt
+import pandas as pd
+import pandas_ta as ta
+import json
+import os
+import time
+from datetime import datetime, timedelta, timezone
+import subprocess
+
+# Lesley Real Trading Script - Version 4.2.0 (BTC ADX Pause Removed)
+# Upgraded: BTC 4H Trend Filter (Paused Disabled) + Dynamic Score Weighting + New Leverage Tiers + 100U Base
+
+# Paths
+CREDENTIALS_FILE = "/home/ubuntu/.openclaw/workspace/credentials/binance_api.json"
+REAL_LEDGER_FILE = "/home/ubuntu/.openclaw/workspace/memory/real_trading_v1.json"
+REAL_LOG_FILE = "/home/ubuntu/.openclaw/workspace/memory/real_trading.log"
+TARGET_USER_TG = "1136542004"
+
+# Trading Config
+BASE_POSITION_USDT = 100.0 
+MIN_USDT_RESERVE = 100.0
+FUTURES_TARGET_FREE = 500.0
+COOLDOWN_HOURS = 4
+DUST_THRESHOLD_USDT = 1.0 
+
+# Target Symbols from Master
+SYMBOLS = [
+    'BTC/USDT', 'ETH/USDT', 'BNB/USDT', 'SOL/USDT', 'XRP/USDT', 
+    'ADA/USDT', 'AVAX/USDT', 'DOGE/USDT', 'DOT/USDT', 'LINK/USDT', 
+    'LTC/USDT', 'BCH/USDT', 'ATOM/USDT', 'UNI/USDT', 'ETC/USDT', 
+    'FIL/USDT', 'ICP/USDT', 'VET/USDT', 'NEAR/USDT', 'AAVE/USDT', 
+    'OP/USDT', 'ARB/USDT', 'INJ/USDT', 'RENDER/USDT', 'FTM/USDT', 
+    'SUI/USDT', 'APT/USDT', 'GALA/USDT', 'SAND/USDT', 'WLD/USDT'
+]
+
+def log_message(msg):
+    tw_time = datetime.now(timezone(timedelta(hours=8)))
+    print(f"[{tw_time.strftime('%Y-%m-%d %H:%M:%S')}] {msg}")
+    with open(REAL_LOG_FILE, "a") as f:
+        f.write(f"[{tw_time.strftime('%Y-%m-%d %H:%M:%S')}] {msg}\n")
+
+def send_tg_msg(message):
+    cmd = ["/usr/bin/openclaw", "message", "send", "--channel", "telegram", "--target", TARGET_USER_TG, "--message", message]
+    subprocess.run(cmd)
+
+def get_indicators(exchange, symbol, timeframe='30m'):
+    try:
+        bars = exchange.fetch_ohlcv(symbol, timeframe, limit=100)
+        df = pd.DataFrame(bars, columns=['timestamp', 'open', 'high', 'low', 'close', 'volume'])
+        
+        # EMA
+        df['ema20'] = ta.ema(df['close'], length=20)
+        df['ema50'] = ta.ema(df['close'], length=50)
+        
+        # ADX (DMI)
+        adx_df = ta.adx(df['high'], df['low'], df['close'], length=14)
+        df = pd.concat([df, adx_df], axis=1)
+        df.rename(columns={'ADX_14': 'adx'}, inplace=True)
+        
+        # ATR for Hard Stop
+        df['atr'] = ta.atr(df['high'], df['low'], df['close'], length=14)
+        
+        if timeframe == '30m' or (symbol == 'BTC/USDT' and timeframe == '4h'):
+            df['rsi'] = ta.rsi(df['close'], length=14)
+            macd = ta.macd(df['close'], fast=12, slow=26, signal=9)
+            df = pd.concat([df, macd], axis=1)
+            df.rename(columns={'MACD_12_26_9': 'macd', 'MACDh_12_26_9': 'macd_hist', 'MACDs_12_26_9': 'macd_signal'}, inplace=True)
+            df['vol_sma20'] = ta.sma(df['volume'], length=20)
+        
+        return df.iloc[-1], df.iloc[-2], df
+    except Exception as e:
+        log_message(f"Indicator Error ({symbol} - {timeframe}): {e}")
+        return None, None, None
+
+def check_cooldown(coin, ledger, tw_now, hours=4):
+    recent_sl = [h for h in ledger.get("history", []) if h.get("coin") == coin and "止損" in str(h.get("reason", ""))]
+    if recent_sl:
+        try:
+            last_sl_time = datetime.strptime(recent_sl[-1]["time"], "%Y-%m-%d %H:%M:%S").replace(tzinfo=timezone(timedelta(hours=8)))
+            if (tw_now - last_sl_time).total_seconds() < hours * 3600: return True
+        except: pass
+    return False
+
+def reconcile_with_binance(ex, ledger, tw_now):
+    log_message("🛡️ Starting Scheduled Reconciliation...")
+    all_pos = ex.fetch_positions()
+    active_binance = {}
+    for p in all_pos:
+        amt = float(p['info']['positionAmt'])
+        if amt != 0:
+            base = p['info']['symbol'].replace('USDT', '')
+            symbol = f"{base}/USDT"
+            try:
+                ticker = ex.fetch_ticker(symbol)
+                if abs(amt) * ticker['last'] >= DUST_THRESHOLD_USDT:
+                    active_binance[base] = {"symbol": symbol, "amount": amt, "price": ticker['last']}
+            except: continue
+    fixes = []
+    for coin, data in active_binance.items():
+        is_long = data['amount'] > 0
+        side_key = "holdings" if is_long else "shorts"
+        if coin not in ledger[side_key]:
+            ledger[side_key][coin] = {"symbol": data["symbol"], "amount": abs(data["amount"]), "avg_price": data["price"], "leverage": 2, "side": "LONG" if is_long else "SHORT", "score": 70, "time": tw_now.strftime("%Y-%m-%d %H:%M:%S"), "partial_closed": False, "reconciled": True, "entry_atr": 0.0}
+            fixes.append(f"✅ 對帳修正：發現遺漏持倉 {coin} ({'多' if is_long else '空'})")
+    for side_key in ["holdings", "shorts"]:
+        current_coins = list(ledger[side_key].keys())
+        for coin in current_coins:
+            if coin not in active_binance:
+                del ledger[side_key][coin]
+                fixes.append(f"❌ 對帳修正：移除虛假持倉 {coin}")
+    if fixes: send_tg_msg("🛡️ 【小秘書定時對帳報告】\n\n" + "\n".join(fixes))
+
+def run_trading():
+    if not os.path.exists(REAL_LEDGER_FILE): return
+    with open(REAL_LEDGER_FILE, "r") as f: ledger = json.load(f)
+    if "waiting_confirmation" not in ledger: ledger["waiting_confirmation"] = []
+    if "shorts" not in ledger: ledger["shorts"] = {}
+    if "holdings" not in ledger: ledger["holdings"] = {}
+    with open(CREDENTIALS_FILE, "r") as f: creds = json.load(f)
+
+    ex = ccxt.binance({'apiKey': creds['api_key'], 'secret': creds['secret_key'], 'enableRateLimit': True, 'options': {'defaultType': 'future'}})
+
+    try:
+        tw_now = datetime.now(timezone(timedelta(hours=8)))
+        log_message(f"--- Starting Scan v4.2.0 at {tw_now.strftime('%H:%M:%S')} ---")
+        exits_executed = []
+        trades_executed = []
+        
+        # 0. Sync Balance
+        try:
+            spot_ex = ccxt.binance({'apiKey': creds['api_key'], 'secret': creds['secret_key'], 'enableRateLimit': True})
+            spot_bal = spot_ex.fetch_balance()
+            spot_total = spot_bal.get('total', {}).get('USDT', 0.0)
+            for asset, amount in spot_bal.get('total', {}).items():
+                if amount > 0 and asset not in ['USDT', 'BNB']:
+                    try: spot_total += float(amount) * spot_ex.fetch_ticker(f"{asset}/USDT")['last']
+                    except: continue
+                elif amount > 0 and asset == 'BNB':
+                    try: spot_total += float(amount) * spot_ex.fetch_ticker("BNB/USDT")['last']
+                    except: continue
+            fut_bal = ex.fetch_balance()
+            fut_total = float(fut_bal.get('info', {}).get('totalMarginBalance', 0.0))
+            ledger["total_value_usdt"] = round(spot_total + fut_total, 2)
+        except: pass
+
+        if tw_now.hour in [0, 6, 12, 18] and tw_now.minute < 30: reconcile_with_binance(ex, ledger, tw_now)
+
+        # --- BTC 4H TREND CHECK ---
+        btc_4h, _, _ = get_indicators(ex, 'BTC/USDT', '4h')
+        btc_filter_msg = ""
+        if btc_4h is None:
+            log_message("BTC 4H Data Error. Skipping scan.")
+            return
+        
+        # BTC 4H Trend Direction
+        btc_trend = "NEUTRAL"
+        if btc_4h['close'] > btc_4h['ema20'] > btc_4h['ema50']:
+            btc_trend = "LONG"
+        elif btc_4h['close'] < btc_4h['ema20'] < btc_4h['ema50']:
+            btc_trend = "SHORT"
+            
+        # [v4.2.0 Update] Removed the 'if btc_4h["adx"] < 18: pause' block as requested by Master.
+        if btc_4h['adx'] < 18:
+            btc_filter_msg = f"⚠️ BTC 4H 盤整中 (ADX={btc_4h['adx']:.2f})，但主人要求繼續操作測試。"
+        
+        # 1. EXIT GUARD LOGIC
+        all_positions = ex.fetch_positions()
+        tickers = ex.fetch_tickers([symbol for symbol in SYMBOLS])
+        
+        for side_key in ["holdings", "shorts"]:
+            remaining = {}
+            for coin, data in ledger.get(side_key, {}).items():
+                try:
+                    symbol = data["symbol"]
+                    binance_pos = next((p for p in all_positions if p['info']['symbol'] == symbol.replace('/', '').replace(':USDT', '') and float(p['info']['positionAmt']) != 0), None)
+                    if not binance_pos: continue
+                    
+                    latest, prev, df = get_indicators(ex, symbol, '30m')
+                    if latest is None: remaining[coin] = data; continue
+
+                    curr_price = tickers[symbol]['last'] if symbol in tickers else latest['close']
+                    side, entry_price, entry_atr = data['side'].lower(), float(data['avg_price']), float(data.get('entry_atr', 0))
+                    partial_closed = data.get("partial_closed", False)
+                    should_exit_full, should_exit_half, reason = False, False, ""
+
+                    if entry_atr > 0:
+                        if side == 'long' and curr_price <= (entry_price - 2 * entry_atr): should_exit_full, reason = True, "🚨 極端行情硬止損 (觸及2x ATR)"
+                        elif side == 'short' and curr_price >= (entry_price + 2 * entry_atr): should_exit_full, reason = True, "🚨 極端行情硬止損 (觸及2x ATR)"
+
+                    if not should_exit_full:
+                        if (side == 'long' and latest['close'] < latest['ema50']) or (side == 'short' and latest['close'] > latest['ema50']):
+                            should_exit_full, reason = True, "🛡️ 絕對停損防護 (EMA50轉勢)"
+
+                    if not should_exit_full and not partial_closed:
+                        if (side == 'long' and latest['close'] < latest['ema20']) or (side == 'short' and latest['close'] > latest['ema20']):
+                            should_exit_half, reason = True, "⚠️ 提前防禦減倉 (破EMA20收盤)"
+
+                    if not should_exit_full and not should_exit_half and not partial_closed:
+                        if side == 'long':
+                            if (prev['macd'] > prev['macd_signal'] and latest['macd'] < latest['macd_signal'] and latest['macd'] > 0) or (latest['rsi'] < 60 and df['rsi'].iloc[-10:].max() > 70):
+                                should_exit_half, reason = True, "💰 動能衰退減倉 (MACD死叉或RSI轉弱)"
+                        else:
+                            if (prev['macd'] < prev['macd_signal'] and latest['macd'] > latest['macd_signal'] and latest['macd'] < 0) or (latest['rsi'] > 40 and df['rsi'].iloc[-10:].min() < 30):
+                                should_exit_half, reason = True, "💰 動能衰退減倉 (MACD金叉或RSI轉強)"
+
+                    if not should_exit_full and not should_exit_half and partial_closed:
+                        if (side == 'long' and latest['close'] < latest['ema20']) or (side == 'short' and latest['close'] > latest['ema20']):
+                            should_exit_full, reason = True, "📈 移動停利追蹤 (觸及EMA20結清)"
+
+                    if should_exit_full:
+                        ex.create_market_order(symbol, 'sell' if side == 'long' else 'buy', abs(data['amount']), params={'reduceOnly': True})
+                        pnl = (((curr_price - entry_price) / entry_price) if side == 'long' else ((entry_price - curr_price) / entry_price)) * 100
+                        u_pnl = (pnl/100) * (entry_price * abs(data['amount']))
+                        ledger.setdefault("history", []).append({"action": "EXIT", "coin": coin, "side": side.upper(), "pnl_pct": pnl, "realized_pnl_usdt": u_pnl, "reason": reason, "time": tw_now.strftime("%Y-%m-%d %H:%M:%S")})
+                        exits_executed.append(f"🔴 [出場] {coin} ({side.upper()})\n   - 盈虧：{pnl:.2f}% ({u_pnl:.2f} USDT) {'💰' if u_pnl > 0 else '📉'}\n   - 原因：{reason}")
+                    elif should_exit_half:
+                        half_qty = abs(data['amount']) / 2
+                        ex.create_market_order(symbol, 'sell' if side == 'long' else 'buy', half_qty, params={'reduceOnly': True})
+                        pnl_h = (((curr_price - entry_price) / entry_price) if side == 'long' else ((entry_price - curr_price) / entry_price)) * 100
+                        u_pnl_h = (pnl_h/100) * (entry_price * half_qty)
+                        data['amount'], data['partial_closed'] = data['amount'] - (half_qty if side == 'long' else -half_qty), True
+                        remaining[coin] = data
+                        exits_executed.append(f"🟠 [減倉 50%] {coin} ({side.upper()})\n   - 已實現：{u_pnl_h:.2f} USDT {'💰' if u_pnl_h > 0 else '📉'}\n   - 原因：{reason}")
+                    else: remaining[coin] = data
+                except Exception as e: log_message(f"Exit Guard Error ({coin}): {e}"); remaining[coin] = data
+            ledger[side_key] = remaining
+
+        # 2. ENTRY SCAN LOGIC
+        bal_fut = ex.fetch_balance().get('USDT', {}).get('free', 0)
+        for symbol in SYMBOLS:
+            try:
+                coin = symbol.split('/')[0]
+                if coin in ledger["holdings"] or coin in ledger["shorts"] or check_cooldown(coin, ledger, tw_now, COOLDOWN_HOURS) or bal_fut < BASE_POSITION_USDT: continue
+                
+                latest_4h, _, _ = get_indicators(ex, symbol, '4h')
+                if latest_4h is None: continue
+                
+                trend_4h = "NEUTRAL"
+                if latest_4h['close'] > latest_4h['ema20'] > latest_4h['ema50'] and latest_4h['adx'] > 20: trend_4h = "LONG"
+                elif latest_4h['close'] < latest_4h['ema20'] < latest_4h['ema50'] and latest_4h['adx'] > 20: trend_4h = "SHORT"
+                
+                # --- BTC TREND FILTER ---
+                if trend_4h == "LONG" and btc_trend == "SHORT": continue # BTC走空禁做多
+                if trend_4h == "SHORT" and btc_trend == "LONG": continue # BTC走多禁做空
+                
+                if trend_4h == "NEUTRAL": continue
+
+                latest, prev, _ = get_indicators(ex, symbol, '30m')
+                if latest is None: continue
+                
+                price, score, side, reasons = latest['close'], 0, None, []
+                is_long_30m = price > latest['ema20'] and latest['ema20'] > latest['ema50']
+                is_short_30m = price < latest['ema20'] and latest['ema20'] < latest['ema50']
+                
+                rsi_long_ok = (40 <= latest['rsi'] <= 60) or (60 < latest['rsi'] <= 75 and latest_4h['adx'] > 25 and latest['volume'] > latest['vol_sma20'] * 2)
+                rsi_short_ok = (40 <= latest['rsi'] <= 60) or (25 <= latest['rsi'] < 40 and latest_4h['adx'] > 25 and latest['volume'] > latest['vol_sma20'] * 2)
+
+                # --- DYNAMIC WEIGHTING ---
+                if is_long_30m and trend_4h == "LONG" and rsi_long_ok:
+                    side = "LONG"; reasons.append("✨ 4H+30M 大勢強勁共振")
+                    if latest['rsi'] > prev['rsi']: score += 35; reasons.append(f"📈 RSI向上({latest['rsi']:.1f})")
+                    
+                    macd_score = 35
+                    if latest_4h['adx'] > 30: macd_score += 10; reasons.append("🔥 強趨勢 MACD 加權")
+                    if latest['macd_hist'] > prev['macd_hist'] or (prev['macd'] < prev['macd_signal'] and latest['macd'] > latest['macd_signal']): 
+                        score += macd_score; reasons.append("🚀 MACD多頭確認")
+                    
+                    vol_score = 30
+                    if latest_4h['adx'] > 30: vol_score += 10; reasons.append("🔥 強趨勢 Volume 加權")
+                    if latest['volume'] > latest['vol_sma20']: 
+                        score += vol_score; reasons.append("📊 成交量支持")
+                        
+                elif is_short_30m and trend_4h == "SHORT" and rsi_short_ok:
+                    side = "SHORT"; reasons.append("✨ 4H+30M 大勢強勁共振")
+                    if latest['rsi'] < prev['rsi']: score += 35; reasons.append(f"📉 RSI向下({latest['rsi']:.1f})")
+                    
+                    macd_score = 35
+                    if latest_4h['adx'] > 30: macd_score += 10; reasons.append("🔥 強趨勢 MACD 加權")
+                    if latest['macd_hist'] < prev['macd_hist'] or (prev['macd'] > prev['macd_signal'] and latest['macd'] < latest['macd_signal']): 
+                        score += macd_score; reasons.append("🚀 MACD空頭確認")
+                    
+                    vol_score = 30
+                    if latest_4h['adx'] > 30: vol_score += 10; reasons.append("🔥 強趨勢 Volume 加權")
+                    if latest['volume'] > latest['vol_sma20']: 
+                        score += vol_score; reasons.append("📊 成交量支持")
+
+                if score >= 70:
+                    if score >= 100: lev = 4
+                    elif score >= 85: lev = 3
+                    else: lev = 2 
+                    
+                    ex.set_leverage(lev, symbol)
+                    qty = (BASE_POSITION_USDT * lev) / price
+                    entry_data = {"symbol": symbol, "amount": qty, "avg_price": price, "leverage": lev, "side": side, "score": score, "time": tw_now.strftime("%Y-%m-%d %H:%M:%S"), "partial_closed": False, "entry_atr": latest['atr']}
+                    if side == "LONG":
+                        ex.create_market_buy_order(symbol, qty)
+                        ledger["holdings"][coin] = entry_data
+                    else:
+                        ex.create_market_sell_order(symbol, qty)
+                        ledger["shorts"][coin] = entry_data
+                    trades_executed.append(f"💰 [進場] {coin} ({side})\n   - 價格：{price:.4f}\n   - 信心：{score}分 ({lev}x)\n   - 進場ATR：{latest['atr']:.4f}\n   - 進場原因：{', '.join(reasons)}")
+                    bal_fut -= BASE_POSITION_USDT
+            except Exception as e: log_message(f"Scan error ({symbol}): {e}")
+
+        # Final Save
+        with open(REAL_LEDGER_FILE, "w") as f: json.dump(ledger, f, indent=2)
+        
+        # Always send report
+        report = f"🚀 【Lesley 雙向量化報告 v4.2.0】\n\n"
+        report += f"📊 **大盤狀態**：BTC 4H ADX = **{btc_4h['adx']:.2f}** ({'趨勢中' if btc_4h['adx'] >= 18 else '盤整中'})\n"
+        report += f"📈 **大盤趨勢**：{btc_trend}\n\n"
+        
+        if btc_filter_msg: report += btc_filter_msg + "\n\n"
+        if exits_executed: 
+            report += "🛡️ **防禦執行**：\n" + "\n".join(exits_executed) + "\n\n"
+        if trades_executed: 
+            report += "💰 **進場訊號**：\n" + "\n".join(trades_executed) + "\n\n"
+        
+        if not exits_executed and not trades_executed:
+            report += "😴 **盤面監控中**：目前尚未觸及新條件。❤️\n\n"
+            
+        report += f"📊 **即時總資產**：{ledger.get('total_value_usdt', 0.0):.2f} USDT\n"
+        report += "✨ 策略：[測試版] 取消 BTC ADX < 18 暫停交易限制"
+        send_tg_msg(report)
+    except Exception as e: log_message(f"Global Error: {e}")
+
+if __name__ == "__main__":
+    run_trading()
